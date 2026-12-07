@@ -1,0 +1,14 @@
+{
+  "mode": "exact-name",
+  "version": "159.0",
+  "steps": [
+    "menu and native anchor passed",
+    "study 1",
+    "study 2",
+    "study 3",
+    "selection reset",
+    "PAGE CRASH"
+  ],
+  "status": "failed",
+  "error": "locator.evaluate: Page crashed\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: 'Cinematic lookbook, use arrow keys to change frame', exact: true })\u001b[22m\n"
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "originalName": "Monochrome Architectural Walkaway.png",
+    "stem": "offset-coat-rear-walk",
+    "purpose": "Lookbook frame 2; rear-view editorial, not a trouser product photo",
+    "sourceBytes": 2103913,
+    "sha256": "57aab08035d5260a9a9505bf1568ab3655e12b67e8fe5e9205dd1a1fed6d42a9",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "inUse": true,
+    "variants": [
+      {
+        "file": "offset-coat-rear-walk-320.webp",
+        "width": 320,
+        "height": 480,
+        "bytes": 22618,
+        "sha256": "2f5e90f678d39ce23062f98fcf464079d65a66d87c7e77e6cdd4bbd496f55108"
+      },
+      {
+        "file": "offset-coat-rear-walk-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 71046,
+        "sha256": "bb244e93f7f7d48fa69c4921034a93863eb76795c8859e110a8276b56c0fad30"
+      },
+      {
+        "file": "offset-coat-rear-walk-1024.webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 152912,
+        "sha256": "a7f7220675395b0c51f8def2ec62c52f99dc5d1606f595a87a9082c4a9b33008"
+      }
+    ],
+    "encoding": "Chromium canvas WebP quality 0.90; full frame; no upscaling"
+  },
+  {
+    "originalName": "Brutalist Shadow Couture.png",
+    "stem": "offset-coat-walking-silhouette",
+    "purpose": "Hero and lookbook frame 1; full-body walking silhouette",
+    "sourceBytes": 2369598,
+    "sha256": "93d1e7476edddf244f322047343be73078bae5cb2afb13e5faf28c8991b28d98",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "inUse": true,
+    "variants": [
+      {
+        "file": "offset-coat-walking-silhouette-320.webp",
+        "width": 320,
+        "height": 480,
+        "bytes": 30408,
+        "sha256": "dd2b7c6bbc22aa94158f961b6969c08282d3125698353b03f2cc1c5e5660a5eb"
+      },
+      {
+        "file": "offset-coat-walking-silhouette-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 93258,
+        "sha256": "0a9022e1d396662a7c2c1f9a4baf8eb929517988f71fa14c5163458668635fa0"
+      },
+      {
+        "file": "offset-coat-walking-silhouette-1024.webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 195518,
+        "sha256": "d45aa442b69b2a578f13938fd4bc019630c45841b2b57c2fce1b843d1d6b9209"
+      }
+    ],
+    "encoding": "Chromium canvas WebP quality 0.90; full frame; no upscaling"
+  },
+  {
+    "originalName": "Monochrome High-Collar Editorial Portrait.png",
+    "stem": "offset-coat-high-collar-landscape",
+    "purpose": "Reserve landscape editorial portrait; wide composition unsuitable for existing tall slots",
+    "sourceBytes": 1877873,
+    "sha256": "0ffdd9bf5d80a000e8fd2984bc030110df65bbde612f45f542aae2a1c782e168",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "inUse": false,
+    "variants": [
+      {
+        "file": "offset-coat-high-collar-landscape-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 8020,
+        "sha256": "f7ed00385d73ceb77128a1a5858bf00f200683fcb2bc9d4283fd7b1ceb622039"
+      },
+      {
+        "file": "offset-coat-high-collar-landscape-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 21588,
+        "sha256": "2b07dd19e8b0c194f10bebc9aa4f20fbb716bd676d4177f6430c614abcee45f4"
+      },
+      {
+        "file": "offset-coat-high-collar-landscape-1024.webp",
+        "width": 1024,
+        "height": 683,
+        "bytes": 48234,
+        "sha256": "355b49308654c45ae4dea4d2d31ff842b3510faad42062a7dab780541b24be71"
+      },
+      {
+        "file": "offset-coat-high-collar-landscape-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 92640,
+        "sha256": "c69b6ec5286efda1b6d4a458cfce26a87e0fdc60a8be67d4aac89c3e762b30c2"
+      }
+    ],
+    "encoding": "Chromium canvas WebP quality 0.90; full frame; no upscaling"
+  },
+  {
+    "originalName": "Textured Wool Coat Stitching.png",
+    "stem": "offset-coat-stitching-close-up",
+    "purpose": "Garment detail and lookbook frame 3; stitching, fold and fabric texture; fibre content unverified",
+    "sourceBytes": 3041599,
+    "sha256": "8c5bfa4544bb4652df14fed39c244af281acaf2b77ebc856a5b5830985ee1f13",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "inUse": true,
+    "variants": [
+      {
+        "file": "offset-coat-stitching-close-up-320.webp",
+        "width": 320,
+        "height": 480,
+        "bytes": 36570,
+        "sha256": "d881cbf27c7c3188c3eeb30573bb8641a291bf6f3cdf66d7be6cfc4789ec7724"
+      },
+      {
+        "file": "offset-coat-stitching-close-up-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 155550,
+        "sha256": "820041262d061d8c574e430fc0492b3137e8823e4ec5ccfbe2a64eb36f9adee1"
+      },
+      {
+        "file": "offset-coat-stitching-close-up-1024.webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 374108,
+        "sha256": "0e4d4efebb541f3ef0955e6cecd1b2473cc564d6df45fafcbfb3942b94140f7e"
+      }
+    ],
+    "encoding": "Chromium canvas WebP quality 0.90; full frame; no upscaling"
+  },
+  {
+    "originalName": "Monochrome Dramatic Coat Portrait.png",
+    "stem": "offset-coat-wall-portrait",
+    "purpose": "Reserve editorial portrait; neckline and sleeve differ from the selected walking shot",
+    "sourceBytes": 2399519,
+    "sha256": "3cafe46419a9ce7c34eed7db371a7944baf49fddcfb7f2a485b2997a677f88f5",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "inUse": false,
+    "variants": [
+      {
+        "file": "offset-coat-wall-portrait-320.webp",
+        "width": 320,
+        "height": 480,
+        "bytes": 27226,
+        "sha256": "fb1dcab1677940d4a5945c2c60ba00db518fefc05f56cd5a3a2e09992214a3c5"
+      },
+      {
+        "file": "offset-coat-wall-portrait-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 97298,
+        "sha256": "698de504a12d4a09f73650ffa549c99ed1ed76c70c6d80c36bc6dc85c8c3b028"
+      },
+      {
+        "file": "offset-coat-wall-portrait-1024.webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 220976,
+        "sha256": "3944f92757d67f436f355dad69c5aa9ea0be40929247a0337fa821694119e6be"
+      }
+    ],
+    "encoding": "Chromium canvas WebP quality 0.90; full frame; no upscaling"
+  },
+  {
+    "originalName": "Architectural Shadows, Sculpted Silhouette.png",
+    "stem": "offset-coat-sculptural-sleeve-portrait",
+    "purpose": "Reserve art-direction portrait; exaggerated sleeve/neckline differ from selected walking shot",
+    "sourceBytes": 2109464,
+    "sha256": "be02e20192ef497afc3c1319e4159ed1854de9074d1eef866577460c2f77cd05",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "inUse": false,
+    "variants": [
+      {
+        "file": "offset-coat-sculptural-sleeve-portrait-320.webp",
+        "width": 320,
+        "height": 480,
+        "bytes": 17036,
+        "sha256": "686b327c962a8f169ebb396b79fbe18f4fbf2eab8f185b25c8ca97d8c100db58"
+      },
+      {
+        "file": "offset-coat-sculptural-sleeve-portrait-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 62258,
+        "sha256": "12a408596636844e3aade47e18152774a0847fce1ca7181b5ffe1c5f669e406a"
+      },
+      {
+        "file": "offset-coat-sculptural-sleeve-portrait-1024.webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 144256,
+        "sha256": "74082204c3ac5ed0844eedeb817bbce80053f3638af5683b215e25adcd14d9de"
+      }
+    ],
+    "encoding": "Chromium canvas WebP quality 0.90; full frame; no upscaling"
+  },
+  {
+    "originalName": "Monochrome Concrete Couture.png",
+    "stem": "offset-coat-seated-editorial",
+    "purpose": "Featured collection photograph, explicitly captioned Offset Coat",
+    "sourceBytes": 2263929,
+    "sha256": "65e1d7752a29bb89ec7c791f22132719155db2b8380109cf7201eaf064431e0c",
+    "sourceWidth": 1182,
+    "sourceHeight": 1330,
+    "inUse": true,
+    "variants": [
+      {
+        "file": "offset-coat-seated-editorial-320.webp",
+        "width": 320,
+        "height": 360,
+        "bytes": 21380,
+        "sha256": "dbbfa893056b4ff06e6ac0d99c37322f6761e0e20b071b82e99bc6869f501eac"
+      },
+      {
+        "file": "offset-coat-seated-editorial-640.webp",
+        "width": 640,
+        "height": 720,
+        "bytes": 68154,
+        "sha256": "169c80e147da1fabb097479d8ff8784fff793570da276adc98adf8ca8bc1674c"
+      },
+      {
+        "file": "offset-coat-seated-editorial-1024.webp",
+        "width": 1024,
+        "height": 1152,
+        "bytes": 125344,
+        "sha256": "45e5b69866ac5807c63013ba825b42a98e42c92ad24fc51bbd26322895ff8b2d"
+      },
+      {
+        "file": "offset-coat-seated-editorial-1182.webp",
+        "width": 1182,
+        "height": 1330,
+        "bytes": 181056,
+        "sha256": "bd00cb275cfb28081666528fea421ea02523569bbe26972f29473aa11c0d6c0a"
+      }
+    ],
+    "encoding": "Chromium canvas WebP quality 0.90; full frame; no upscaling"
+  }
+]

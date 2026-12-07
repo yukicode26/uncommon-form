@@ -1,11 +1,11 @@
 
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import App from './App.tsx'
+import { RawFormV2 } from './website/raw-form-v2/RawFormV2'
 import './index.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <RawFormV2 />
   </StrictMode>,
 )

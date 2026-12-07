@@ -1,0 +1,14 @@
+{
+  "mode": "dom-locator",
+  "version": "159.0",
+  "steps": [
+    "menu and native anchor passed",
+    "study 1",
+    "study 2",
+    "study 3",
+    "selection reset",
+    "lookbook scroll passed",
+    "lookbook selection passed"
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,205 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "date": "2026-12-07T10:18:56.516Z",
+  "browsers": [
+    {
+      "name": "chromium",
+      "version": "159.0.8154.6",
+      "status": "passed"
+    },
+    {
+      "name": "firefox",
+      "version": "159.0",
+      "status": "passed"
+    },
+    {
+      "name": "webkit",
+      "version": "27.2",
+      "status": "passed"
+    }
+  ],
+  "cases": [
+    {
+      "browser": "chromium",
+      "width": 320,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "chromium",
+      "width": 375,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "chromium",
+      "width": 768,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "chromium",
+      "width": 1024,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "chromium",
+      "width": 1440,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "firefox",
+      "width": 320,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "firefox",
+      "width": 375,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "firefox",
+      "width": 768,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "firefox",
+      "width": 1024,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "firefox",
+      "width": 1440,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 320,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 375,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 768,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 1024,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 1440,
+      "navigation": "passed",
+      "focus": "passed",
+      "filmstrip": "passed",
+      "markers": "passed",
+      "images": "loaded; native dimensions; WebP srcset",
+      "axe": "passed",
+      "overflow": "passed",
+      "motion": "passed"
+    }
+  ],
+  "consoleErrors": [],
+  "preserved": 123
+}

@@ -1,8 +1,25 @@
-# React Design System
+# UNCOMMON FORM — RAW FORM
 
 ## Project overview
 
-A small design system built to practise creating reusable, accessible React components. It includes shared design tokens, component documentation in Storybook, and example forms that show how the components work together.
+An editorial website for a fictional independent Melbourne fashion label. The human-approved colour RAW FORM V2 direction now runs at the main entry point. Its layout, photography, typography and interactions are preserved. The React design system, Storybook documentation and example forms remain available.
+
+## Website previews and archives
+
+Run `npm run dev` and use the local address printed by Vite (normally `http://localhost:5173`). For a built preview, run `npm run build`, then `npm run preview` (normally port 4173; Vite prints another port if occupied).
+
+| Path | Experience |
+| --- | --- |
+| `/` | Approved colour RAW FORM production implementation; design and functionality accepted |
+| `/monochrome.html` | Previous monochrome production archive, with its original assets and interactions |
+| `/raw-form-v2.html` | Preserved V2 exploration entry, including its archive link |
+| `/exploration.html` | Three original design explorations |
+| `/exploration-claude.html` | Three revised explorations |
+| `/independent.html` | Three independent explorations |
+
+Production has no exploration switcher or archive control. All archives have separate entries; shared component APIs and previous tests remain intact. No backend, checkout or account service is implemented. The human creative director has approved the design and functionality and authorised the final local commit. Deployment and push remain unauthorised.
+
+[Final commit checks](docs/production-v2/COMMIT-REVIEW.md) · [Final production review and screenshots](docs/production-v2/REVIEW.md) · [Photo inventory and original files](docs/raw-form-v2/asset-inventory.json) · [Browser results](docs/production-v2/built-evidence/browser-results.json) · [Coverage scopes](docs/production-v2/coverage-summary.json)
 
 [Storybook](#storybook-and-examples) · [Component guide](docs/component-guide.md) · [Design tokens](#design-tokens) · [Testing and CI](#testing) · [Reuse](#reusing-the-components) · [AI development rules](AGENTS.md) · [Roadmap](docs/ROADMAP.md) · [Progress](docs/PROGRESS.md)
 
@@ -18,7 +35,7 @@ npm run dev
 
 In a second terminal, run `npm run storybook`. With Storybook running, open a third terminal at the same root and run `codex`; check `/mcp` and `/skills`.
 
-- **New website starter:** follow the [project starter guide](docs/project-starter.md) for GitHub template setup, GitHub Desktop, branding, content boundaries, and verification. The default app is a development showcase, not a client website.
+- **New website starter:** follow the [project starter guide](docs/project-starter.md) for the inherited template workflow. This checkout's default app is UNCOMMON FORM; the component showcase remains in `src/App.tsx` and Storybook.
 - **Design system reuse:** see [Reusing the components](#reusing-the-components) to bring the components and tokens into an existing application. This repository is private as an npm package; template use does not require publishing a package.
 
 The starter passed separate-repository verification (Phase 3.4). Phase 4.2 refinements are implemented but await practical validation in the next independent website project. Template copies do not automatically receive later template changes.
@@ -113,6 +130,16 @@ npm run preview
 ```
 
 ## Testing
+
+After the normal checks below and the production build, run the website browser and image-loading checks against the preview server's actual URL:
+
+```bash
+node docs/production-v2/verify.mjs http://127.0.0.1:4173
+node docs/production-v2/performance.mjs http://127.0.0.1:4173
+node docs/production-v2/coverage-summary.mjs
+```
+
+The browser script uses installed Chromium, Firefox and WebKit at 320/375/768/1024/1440px. It also checks archive routes, preservation hashes, axe, keyboard/focus, reduced motion, responsive WebP loading and overflow. The performance script records a cold-cache Chromium lab sample, not field performance. The coverage summary reads the latest all-project coverage run, retaining untested entries and archive code. See [the final review](docs/production-v2/REVIEW.md) for scope and remaining limits.
 
 Vitest runs pure TypeScript tests in the Node-based `logic` project and Storybook interaction tests in Chromium through Playwright. Put pure tests in `src/**/*.test.ts` or `src/**/*.spec.ts`; keep DOM interactions in stories. Install the browser once per Playwright version. On Linux, add `--with-deps` if system libraries are missing.
 
@@ -211,6 +238,7 @@ Confirm that Codex discovers the skill and uses it when explicitly invoked. For 
 ├── src/
 │   ├── components/         # Reusable components and their stories
 │   ├── examples/           # Form, settings, and layout demos
+│   ├── website/            # RAW FORM production composition and preserved explorations
 │   ├── tokens/             # Design token stories
 │   ├── App.tsx             # Local component showcase
 │   ├── index.css           # Tailwind setup and design tokens

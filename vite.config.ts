@@ -9,10 +9,22 @@ import { playwright } from '@vitest/browser-playwright';
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  build: {
+    rolldownOptions: {
+      input: {
+        main: path.resolve(import.meta.dirname, 'index.html'),
+        monochrome: path.resolve(import.meta.dirname, 'monochrome.html'),
+        exploration: path.resolve(import.meta.dirname, 'exploration.html'),
+        explorationClaude: path.resolve(import.meta.dirname, 'exploration-claude.html'),
+        independent: path.resolve(import.meta.dirname, 'independent.html'),
+        rawFormV2: path.resolve(import.meta.dirname, 'raw-form-v2.html'),
+      },
+    },
+  },
   test: {
     coverage: {
       provider: 'v8',
-      include: ['src/App.tsx', 'src/{components,examples,website}/**/*.{ts,tsx}'],
+      include: ['src/App.tsx', 'src/main.tsx', 'src/{components,examples,website}/**/*.{ts,tsx}'],
       exclude: ['**/*.stories.*', '**/*.test.*', '**/*.spec.*'],
     },
     projects: [{

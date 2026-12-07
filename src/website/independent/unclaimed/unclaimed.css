@@ -1,0 +1,155 @@
+/* UNCLAIMED — a lost property office. Manila, archive board, violet stamp ink, tram green, brass. Scoped to .uc. */
+.uc {
+  --manila: #ead9b0;
+  --board: #d7cfbe;
+  --cream: #f7f0de;
+  --ink: #24211d;
+  --violet: #4b3896;
+  --red: #a42f27;
+  --tram: #2d5b3f;
+  --brass: #b48a3c;
+  --label: 'DIN Condensed', 'Arial Narrow', 'Roboto Condensed', 'Helvetica Neue', sans-serif;
+  --type: 'American Typewriter', 'Courier Prime', 'Courier New', monospace;
+  --hand: 'Bradley Hand', 'Segoe Print', 'Snell Roundhand', cursive;
+  /* Tokens consumed by the shared Tabs. */
+  --foreground: var(--ink);
+  --surface: var(--cream);
+  --border: var(--ink);
+  --focus-ring: var(--violet);
+  font-family: var(--type);
+  color: var(--ink);
+  background: var(--board);
+  overflow-x: clip;
+}
+.uc *, .uc *::before, .uc *::after { box-sizing: border-box; }
+.uc a { color: inherit; }
+.uc :focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+.uc button { font: inherit; cursor: pointer; }
+.uc-skip { position: absolute; left: 12px; top: -80px; z-index: 30; padding: 12px 16px; background: var(--ink); color: var(--cream); }
+.uc-skip:focus { top: 12px; }
+.uc-label, .uc dt, .uc caption, .uc th { font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.uc-label { display: block; margin: 0 0 10px; color: var(--tram); }
+.uc h1, .uc h2 { margin: 0; font-family: var(--label); font-weight: 700; text-transform: uppercase; line-height: .88; letter-spacing: -.005em; }
+.uc h2 { font-size: clamp(56px, 9vw, 150px); }
+
+/* Header: a cabinet of drawers with brass label holders. */
+.uc-cabinet { display: grid; grid-template-columns: auto 1fr; gap: 10px 3vw; align-items: center; padding: 16px 3vw; background: var(--tram); color: var(--cream); }
+.uc-mark { display: flex; flex-direction: column; font-family: var(--label); font-size: 30px; font-weight: 700; line-height: .9; text-decoration: none; text-transform: uppercase; }
+.uc-mark span { margin-top: 4px; font-family: var(--type); font-size: 11px; font-weight: 400; letter-spacing: .06em; text-transform: none; }
+.uc-cabinet ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.uc-cabinet li a { display: grid; place-items: center; min-height: 56px; padding: 8px; background: linear-gradient(#3a6c4e, #24503a); box-shadow: inset 0 0 0 2px #1b3b2a; text-decoration: none; }
+.uc-holder { padding: 4px 10px; border: 2px solid var(--brass); background: var(--cream); color: var(--ink); font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; box-shadow: inset 0 0 0 1px #8a6a2a; }
+.uc-cabinet li a:hover .uc-holder { background: #fff; }
+
+/* Ledger hero: ruled page, a heavy violet stamp. */
+.uc-ledger { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 6vh 4vw; padding: 9vh 3vw 12vh; background:
+  linear-gradient(90deg, transparent 2.6vw, rgb(164 47 39 / .5) 2.6vw calc(2.6vw + 1px), transparent calc(2.6vw + 1px)),
+  repeating-linear-gradient(to bottom, transparent 0 31px, rgb(45 91 63 / .22) 31px 32px), var(--cream); }
+.uc h1 { font-size: clamp(54px, 7vw, 120px); }
+.uc h1 span { color: var(--violet); }
+.uc-intro { max-width: 52ch; margin: 28px 0 0; font-size: 17px; line-height: 1.6; }
+.uc-stamp { align-self: center; justify-self: center; display: grid; place-items: center; gap: 6px; width: min(32vw, 360px); aspect-ratio: 1; padding: 12%; border: 8px double var(--violet); border-radius: 50%; color: var(--violet); font-family: var(--label); text-align: center; text-transform: uppercase; transform: rotate(-14deg); mix-blend-mode: multiply; opacity: .9; animation: uc-stamp .5s cubic-bezier(.2, 1.6, .4, 1) .4s both; }
+.uc-stamp span { font-size: clamp(14px, 1.4vw, 20px); letter-spacing: .2em; }
+.uc-stamp strong { font-size: clamp(30px, 3.4vw, 52px); line-height: .9; }
+@keyframes uc-stamp { from { transform: rotate(-14deg) scale(1.6); opacity: 0; } }
+.uc-ledger-head { grid-row: 1 / 3; }
+.uc-stamp { grid-column: 2; grid-row: 1; }
+.uc-statement { grid-column: 2; grid-row: 2; margin: 0; font-size: clamp(18px, 1.6vw, 22px); text-align: center; }
+.uc-table { grid-column: 1 / -1; width: 100%; border-collapse: collapse; font-size: 15px; }
+.uc caption { padding-bottom: 10px; color: var(--red); text-align: left; }
+.uc th { padding: 8px 12px 8px 0; border-bottom: 2px solid var(--ink); text-align: left; font-size: 14px; }
+.uc td { padding: 9px 12px 8px 0; border-bottom: 1px solid rgb(45 91 63 / .35); vertical-align: top; }
+.uc td:nth-child(2) { color: var(--red); font-weight: 700; }
+
+/* Drawer: catalogue cards behind divider tabs. */
+.uc-drawer { padding: 14vh 3vw; background: var(--board); }
+.uc-drawer-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 6vh; }
+.uc-cards [role='tablist'] { gap: 6px; padding: 0 0 0 14px; border: 0; overflow: visible; }
+.uc-cards [role='tab'] { min-height: 48px; padding: 0 22px; border: 0; border-radius: 10px 10px 0 0; background: var(--manila); color: var(--ink); font-family: var(--label); font-size: 18px; font-weight: 700; letter-spacing: .06em; box-shadow: inset 0 -6px 8px -6px rgb(0 0 0 / .25); }
+.uc-cards [role='tab'][data-hovered] { background: #f1e3bf; }
+.uc-cards [role='tab'][data-selected] { background: var(--cream); color: var(--red); box-shadow: none; transform: translateY(2px); }
+.uc-cards [role='tabpanel'] { padding: 0; }
+.uc-card { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 4vw; padding: 34px; background: repeating-linear-gradient(to bottom, transparent 0 33px, rgb(68 112 190 / .28) 33px 34px) 0 74px / 100% calc(100% - 74px) no-repeat, linear-gradient(var(--red), var(--red)) 0 72px / 100% 2px no-repeat, var(--cream); box-shadow: 0 2px 0 #b9af9a, 0 20px 30px -24px rgb(0 0 0 / .6); }
+.uc-card-swatch { aspect-ratio: 1; border: 1px solid var(--ink); box-shadow: 6px 6px 0 rgb(36 33 29 / .15); transform: rotate(-2deg); }
+.uc-swatch { display: block; width: 100%; height: 100%; }
+.uc dl { margin: 0; }
+.uc-card dl div { display: grid; grid-template-columns: 120px 1fr; gap: 14px; padding: 6px 0 9px; }
+.uc dt { color: var(--tram); }
+.uc dd { margin: 0; font-size: 17px; line-height: 1.5; }
+.uc-big { font-family: var(--label); font-size: 64px !important; font-weight: 700; line-height: .9 !important; color: var(--red); }
+.uc-card-stamp { position: absolute; right: 4%; bottom: 10%; padding: 6px 14px; border: 4px solid var(--red); color: var(--red); font-family: var(--label); font-size: clamp(26px, 3vw, 44px); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; transform: rotate(-9deg); opacity: .8; mix-blend-mode: multiply; }
+
+/* Claimants: luggage tags on string, turned over to read. */
+.uc-claimants { padding: 14vh 3vw; background: var(--tram); color: var(--cream); }
+.uc-claimants .uc-label { color: var(--manila); }
+.uc-tags { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3vw; margin: 10vh 0 0; padding: 0; list-style: none; }
+.uc-tag-wrap { position: relative; display: flex; flex-direction: column; align-items: center; gap: 18px; padding-top: 70px; perspective: 900px; }
+.uc-tag-wrap::before { content: ''; position: absolute; top: 0; left: 50%; width: 2px; height: 86px; background: #c9b27a; transform: rotate(var(--tilt)); transform-origin: top; }
+.uc-tag { position: relative; width: 100%; max-width: 250px; aspect-ratio: 5 / 8; transform: rotate(var(--tilt)); transform-style: preserve-3d; transition: transform .6s cubic-bezier(.3, .7, .3, 1); }
+.uc-tag[data-flipped='true'] { transform: rotate(var(--tilt)) rotateY(180deg); }
+.uc-tag-face { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 10px; padding: 64px 22px 22px; background: radial-gradient(circle at 50% 30px, var(--tram) 0 9px, var(--brass) 10px 14px, transparent 15px), var(--manila); color: var(--ink); clip-path: polygon(22% 0, 78% 0, 100% 12%, 100% 100%, 0 100%, 0 12%); backface-visibility: hidden; }
+.uc-tag-face .uc-label { color: var(--tram); }
+.uc-tag-front strong { font-family: var(--label); font-size: clamp(42px, 4vw, 64px); line-height: .9; text-transform: uppercase; }
+.uc-tag-item { margin-top: auto; padding-top: 10px; border-top: 2px dashed var(--ink); color: var(--red); font-family: var(--label); font-size: 20px; font-weight: 700; text-transform: uppercase; }
+.uc-tag-back { justify-content: center; transform: rotateY(180deg); background: radial-gradient(circle at 50% 30px, var(--tram) 0 9px, var(--brass) 10px 14px, transparent 15px), var(--cream); }
+.uc-tag-back p { margin: 0; font-family: var(--hand); font-size: clamp(21px, 1.9vw, 27px); line-height: 1.3; color: var(--violet); }
+.uc-tag-wrap button { min-height: 44px; padding: 0 14px; border: 2px solid var(--cream); background: transparent; color: var(--cream); font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.uc-tag-wrap button:hover, .uc-tag-wrap button[aria-pressed='true'] { background: var(--cream); color: var(--tram); }
+.uc-claimants :focus-visible { outline-color: var(--manila); }
+
+/* Report: a form beside a loupe with real magnification steps. */
+.uc-report { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6vw; align-items: center; padding: 14vh 3vw; background: var(--manila); }
+.uc-report-form dl { margin-top: 5vh; border-top: 2px solid var(--ink); }
+.uc-report-form dl div { display: grid; grid-template-columns: 130px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--ink); }
+.uc-loupe { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.uc-loupe-lens { width: min(100%, 420px); aspect-ratio: 1; overflow: hidden; border: 14px solid #1e1c19; border-radius: 50%; box-shadow: inset 0 0 40px rgb(0 0 0 / .6), 0 0 0 3px var(--brass), 14px 18px 0 rgb(36 33 29 / .2); }
+.uc-mend { fill: none; stroke: #f2ebd7; stroke-width: .9; stroke-linecap: round; }
+.uc-zoom { display: flex; gap: 0; border: 2px solid var(--ink); }
+.uc-zoom button { min-width: 84px; min-height: 46px; border: 0; border-right: 2px solid var(--ink); background: var(--cream); color: var(--ink); font-family: var(--label); font-size: 18px; font-weight: 700; }
+.uc-zoom button:last-child { border-right: 0; }
+.uc-zoom button[aria-pressed='true'] { background: var(--ink); color: var(--cream); }
+.uc-loupe > p { max-width: 44ch; min-height: 4.6em; margin: 0; font-size: 16px; line-height: 1.55; text-align: center; }
+
+/* Letter: onion-skin paper, folded in thirds. */
+.uc-letter { padding: 16vh 3vw; background: var(--board); }
+.uc-paper { position: relative; max-width: 720px; margin: 0 auto 0 12vw; padding: 9vh 7vw 10vh; background:
+  linear-gradient(to bottom, transparent 33%, rgb(0 0 0 / .06) 33.3%, transparent 34%, transparent 66%, rgb(0 0 0 / .06) 66.6%, transparent 67%), #fbf8ef; box-shadow: 0 30px 50px -30px rgb(0 0 0 / .5); transform: rotate(1.2deg); }
+.uc-paper h2 { margin-bottom: 5vh; font-family: var(--type); font-size: clamp(22px, 2.4vw, 32px); font-weight: 400; text-transform: none; line-height: 1.2; }
+.uc-paper p { margin: 0 0 1.4em; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.7; }
+.uc .uc-sign { margin: 6vh 0 0; font-family: var(--hand); font-size: clamp(34px, 3.4vw, 50px); color: var(--violet); transform: rotate(-4deg); transform-origin: left; }
+.uc-received { position: absolute; top: 8%; right: -4%; padding: 4px 12px; border: 3px solid var(--violet); color: var(--violet); font-family: var(--label); font-size: 26px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; transform: rotate(11deg); opacity: .75; mix-blend-mode: multiply; }
+
+/* Footer: a claim ticket with a perforated edge. */
+.uc-ticket { display: grid; grid-template-columns: auto 1fr; gap: 6px 3vw; align-items: baseline; padding: 40px 3vw 30px; background: radial-gradient(circle at 8px 0, var(--board) 5px, transparent 6px) 0 0 / 16px 10px repeat-x, var(--red); color: var(--cream); }
+.uc-ticket p { margin: 0; }
+.uc-ticket-no { grid-row: span 2; font-family: var(--label); font-size: clamp(56px, 9vw, 140px); font-weight: 700; line-height: .9; }
+.uc-ticket p:nth-child(2) { font-size: clamp(18px, 1.8vw, 26px); }
+.uc-fine { font-size: 13px; }
+
+@media (max-width: 900px) {
+  .uc-cabinet { grid-template-columns: 1fr; }
+  .uc-cabinet ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .uc-ledger, .uc-report { grid-template-columns: 1fr; }
+  .uc-ledger-head, .uc-stamp, .uc-statement { grid-column: 1; grid-row: auto; }
+  .uc-stamp { width: min(64vw, 300px); }
+  .uc-card { grid-template-columns: 1fr; padding: 24px; }
+  .uc-card-swatch { width: 70%; }
+  .uc-tags { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10vw 6vw; }
+  .uc-paper { margin: 0 auto; }
+}
+@media (max-width: 560px) {
+  .uc-cabinet ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .uc-cabinet li:last-child { grid-column: 1 / -1; }
+  .uc-ledger, .uc-drawer, .uc-claimants, .uc-report, .uc-letter { padding-left: 5vw; padding-right: 5vw; }
+  .uc-table th:nth-child(1), .uc-table td:nth-child(1) { display: none; }
+  .uc-cards [role='tablist'] { flex-wrap: wrap; padding-left: 0; }
+  .uc-cards [role='tab'] { padding: 0 14px; font-size: 16px; }
+  .uc-card dl div { grid-template-columns: 1fr; gap: 2px; }
+  .uc-tags { grid-template-columns: 1fr; }
+  .uc-tag { max-width: 230px; }
+  .uc-ticket { grid-template-columns: 1fr; }
+  .uc-received { top: -18px; right: 6px; font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .uc *, .uc *::before, .uc *::after { animation: none !important; transition: none !important; }
+}

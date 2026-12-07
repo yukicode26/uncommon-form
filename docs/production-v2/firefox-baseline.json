@@ -1,0 +1,14 @@
+{
+  "mode": "baseline",
+  "version": "159.0",
+  "steps": [
+    "menu and native anchor passed",
+    "study 1",
+    "study 2",
+    "study 3",
+    "selection reset",
+    "PAGE CRASH"
+  ],
+  "status": "failed",
+  "error": "locator.evaluate: Page crashed\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Cinematic lookbook/ })\u001b[22m\n"
+}

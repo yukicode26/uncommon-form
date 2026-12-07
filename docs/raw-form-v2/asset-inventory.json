@@ -1,0 +1,347 @@
+[
+  {
+    "originalName": "Uncommon Form_ Raw Silhouettes.png",
+    "stem": "raw-form-v2-design-mockup",
+    "role": "reference",
+    "bytes": 2051726,
+    "sha256": "133775aab93ad6a251329826e1330c0552beb54e80c195ebce1ed075db3b4bde",
+    "width": 1184,
+    "height": 1328,
+    "outputs": []
+  },
+  {
+    "originalName": "Monochrome Draped Coat Editorial.png",
+    "stem": "campaign-detail-collage",
+    "role": "collage",
+    "bytes": 2336220,
+    "sha256": "0988e9b5a55ba7887a887417fa17411e11876be5403b2825bb83f0471398d26b",
+    "width": 1536,
+    "height": 1024,
+    "outputs": [
+      {
+        "key": "fabric",
+        "stem": "detail-black-fabric-folds",
+        "x": 0,
+        "y": 0,
+        "width": 625,
+        "height": 1024,
+        "variants": [
+          {
+            "file": "detail-black-fabric-folds-320.webp",
+            "width": 320,
+            "height": 524,
+            "bytes": 18514,
+            "sha256": "47588939594925599568248b10269489862a0a4336c4233c4f041b530606e6a7"
+          },
+          {
+            "file": "detail-black-fabric-folds-625.webp",
+            "width": 625,
+            "height": 1024,
+            "bytes": 61952,
+            "sha256": "e028e5419e6833b50d62fbae205e92e4dd4c24d3c6166c06de3c7a5b7fca90aa"
+          }
+        ]
+      },
+      {
+        "key": "collar",
+        "stem": "detail-high-collar-buttons",
+        "x": 638,
+        "y": 0,
+        "width": 469,
+        "height": 565,
+        "variants": [
+          {
+            "file": "detail-high-collar-buttons-320.webp",
+            "width": 320,
+            "height": 386,
+            "bytes": 16348,
+            "sha256": "eb230c3e57d7e14f7c055f7e41ca3f4abb39517f911f0589d5fc7271a579aea0"
+          },
+          {
+            "file": "detail-high-collar-buttons-469.webp",
+            "width": 469,
+            "height": 565,
+            "bytes": 34474,
+            "sha256": "feaf783d13e1745ac4c4f3fc294c261b5e0b08905bb1080d083ea9cd0cfeb3b6"
+          }
+        ]
+      },
+      {
+        "key": "back",
+        "stem": "detail-layered-coat-back",
+        "x": 1119,
+        "y": 0,
+        "width": 417,
+        "height": 1024,
+        "variants": [
+          {
+            "file": "detail-layered-coat-back-320.webp",
+            "width": 320,
+            "height": 786,
+            "bytes": 37604,
+            "sha256": "9852b19a4e12e53cf8f5b45aac734394560973be5ad0a9447a4bed52a0c178a1"
+          },
+          {
+            "file": "detail-layered-coat-back-417.webp",
+            "width": 417,
+            "height": 1024,
+            "bytes": 61272,
+            "sha256": "15fd4e7542500017ab8bb618ea4b203ca8de45a8f73d90ef1390878bdefabec2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "originalName": "Sculptural Blackwear in Concrete Shadows-1.png",
+    "stem": "campaign-seated-steps",
+    "role": "seated",
+    "bytes": 2481365,
+    "sha256": "3e6b4286a99e0586a72ec6e51a03bf5392f1dc4b74c3bc9b7493c33f2de50e69",
+    "width": 1024,
+    "height": 1536,
+    "outputs": [
+      {
+        "key": "seated",
+        "stem": "campaign-seated-steps",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1536,
+        "variants": [
+          {
+            "file": "campaign-seated-steps-320.webp",
+            "width": 320,
+            "height": 480,
+            "bytes": 34006,
+            "sha256": "569d4482d0133cda506a0f9cc217b376b0e985789d3186d7655af279bd856b02"
+          },
+          {
+            "file": "campaign-seated-steps-640.webp",
+            "width": 640,
+            "height": 960,
+            "bytes": 107252,
+            "sha256": "3241a1bd037cc1d607625761fa52615b3d684ec11e94a73d6b737578119bbbf7"
+          },
+          {
+            "file": "campaign-seated-steps-1024.webp",
+            "width": 1024,
+            "height": 1536,
+            "bytes": 245228,
+            "sha256": "88cc5fbab9ee1597fcff368bed13997bc895378c4dfe11f1aeb1eada5093a8b5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "originalName": "Brooding Elegance on Mossy Steps.png",
+    "stem": "campaign-seated-hand-portrait",
+    "role": "rest",
+    "bytes": 2197479,
+    "sha256": "4cd06b4dfc84a3e23563613f6ec0ee3569cf9cd7c04db8ab9cd99a4916211f20",
+    "width": 1024,
+    "height": 1536,
+    "outputs": [
+      {
+        "key": "rest",
+        "stem": "campaign-seated-hand-portrait",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1536,
+        "variants": [
+          {
+            "file": "campaign-seated-hand-portrait-320.webp",
+            "width": 320,
+            "height": 480,
+            "bytes": 21866,
+            "sha256": "67c7cf15483684995864459abee6ce6e3028ae1b6327c0f3fac11a39c1641795"
+          },
+          {
+            "file": "campaign-seated-hand-portrait-640.webp",
+            "width": 640,
+            "height": 960,
+            "bytes": 73970,
+            "sha256": "d377a29de3e9da7364f9ea5c99e32c3f210b116f25b8ede7d6e790127d3bff3f"
+          },
+          {
+            "file": "campaign-seated-hand-portrait-1024.webp",
+            "width": 1024,
+            "height": 1536,
+            "bytes": 173704,
+            "sha256": "af824f88c935c948f03c42988a1758a8bdea124e5ded31fffa234b298443666a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "originalName": "Avant-Garde Blackwear Against Mossy Concrete.png",
+    "stem": "campaign-standing-full-length",
+    "role": "standing",
+    "bytes": 2639252,
+    "sha256": "66828dc36aa8327e8622250e33d2c470033dafa0dfdda50c08adcece37c3f99f",
+    "width": 1024,
+    "height": 1536,
+    "outputs": [
+      {
+        "key": "standing",
+        "stem": "campaign-standing-full-length",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1536,
+        "variants": [
+          {
+            "file": "campaign-standing-full-length-320.webp",
+            "width": 320,
+            "height": 480,
+            "bytes": 35906,
+            "sha256": "8ccd1341eabb6f83d16a2c26fe39b89595b4fce3a7a4d7dcafcd237a5d4141ef"
+          },
+          {
+            "file": "campaign-standing-full-length-640.webp",
+            "width": 640,
+            "height": 960,
+            "bytes": 124960,
+            "sha256": "b2630817efcdc1d2bb1ac6185c6ed663fd982e9c5a87c5ff1c03e577296c2f5e"
+          },
+          {
+            "file": "campaign-standing-full-length-1024.webp",
+            "width": 1024,
+            "height": 1536,
+            "bytes": 277338,
+            "sha256": "c94f5e01a0a5d8f66ec0dc0b65dee654d37c0f584c82f16beea72f82bc40dd9e"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "originalName": "Moody Architectural Noir Editorial-2.png",
+    "stem": "campaign-column-lean",
+    "role": "lean",
+    "bytes": 2759410,
+    "sha256": "3b20c94ecfc61dbcdff95653139bfcbdf32a57cc89eabd1b57d22ccbacbf8648",
+    "width": 1024,
+    "height": 1536,
+    "outputs": [
+      {
+        "key": "lean",
+        "stem": "campaign-column-lean",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1536,
+        "variants": [
+          {
+            "file": "campaign-column-lean-320.webp",
+            "width": 320,
+            "height": 480,
+            "bytes": 35912,
+            "sha256": "e718128929146266e9c7be633cba27a745b84b6087fc367ba78b811ac4b18944"
+          },
+          {
+            "file": "campaign-column-lean-640.webp",
+            "width": 640,
+            "height": 960,
+            "bytes": 131444,
+            "sha256": "0b77da21085f88342f70d18c3a46c28a2a2ea675aab8621008e1fbc73d2055de"
+          },
+          {
+            "file": "campaign-column-lean-1024.webp",
+            "width": 1024,
+            "height": 1536,
+            "bytes": 305870,
+            "sha256": "016d9ebac86e146981807b610960e8febbff85e932a9eaefe8098621fda2a9d3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "originalName": "Mossy Concrete, Sculptural Black Coat-1.png",
+    "stem": "campaign-sculptural-mid-portrait",
+    "role": "drape",
+    "bytes": 2354388,
+    "sha256": "9e3186c04fef7f7df867beef95b775cb199bd92ae61b0dc2b6920a350949db35",
+    "width": 1024,
+    "height": 1536,
+    "outputs": [
+      {
+        "key": "drape",
+        "stem": "campaign-sculptural-mid-portrait",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1536,
+        "variants": [
+          {
+            "file": "campaign-sculptural-mid-portrait-320.webp",
+            "width": 320,
+            "height": 480,
+            "bytes": 27148,
+            "sha256": "bbd675a203cd248a25d0cfce3ea5f6fd71ffa8b50328146031fcdc2e5695ba0c"
+          },
+          {
+            "file": "campaign-sculptural-mid-portrait-640.webp",
+            "width": 640,
+            "height": 960,
+            "bytes": 92830,
+            "sha256": "17eac2d00b5836a1021edb075e89d866da300baa6175f575a83144ad7a19a439"
+          },
+          {
+            "file": "campaign-sculptural-mid-portrait-1024.webp",
+            "width": 1024,
+            "height": 1536,
+            "bytes": 216976,
+            "sha256": "50b3419e567daae91c136abaf1b5017b2c6536f5a3bbb6c592a9e4df7dd6c158"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "originalName": "Sculptural Black Coat Portrait-2.png",
+    "stem": "campaign-high-collar-close-up",
+    "role": "portrait",
+    "bytes": 2304697,
+    "sha256": "644f308ff52c578d8fb0f69d152d016b9fcee000856941a6a07770be31e3fcc2",
+    "width": 1024,
+    "height": 1536,
+    "outputs": [
+      {
+        "key": "portrait",
+        "stem": "campaign-high-collar-close-up",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1536,
+        "variants": [
+          {
+            "file": "campaign-high-collar-close-up-320.webp",
+            "width": 320,
+            "height": 480,
+            "bytes": 22206,
+            "sha256": "f4e1440a708c5c330081ef093453546c2d035f9c4b99efe70b8eb57233c08d94"
+          },
+          {
+            "file": "campaign-high-collar-close-up-640.webp",
+            "width": 640,
+            "height": 960,
+            "bytes": 81126,
+            "sha256": "602f4c3631c739f7a18708b232a90584f1bb8274851b3c97770bc9396e8a0382"
+          },
+          {
+            "file": "campaign-high-collar-close-up-1024.webp",
+            "width": 1024,
+            "height": 1536,
+            "bytes": 193928,
+            "sha256": "9d47b4913c22f1670fbc288ba5db57c83fc9472462ef586371b058262e81993f"
+          }
+        ]
+      }
+    ]
+  }
+]

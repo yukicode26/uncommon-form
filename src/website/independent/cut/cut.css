@@ -1,0 +1,157 @@
+/* CUT TO YOU — a cutting table. Pattern paper, tailor's chalk, tracing-wheel red, tape-measure yellow. Scoped to .ct. */
+.ct {
+  --paper: #f3f0e6;
+  --white: #fbfaf6;
+  --graphite: #1e1e1c;
+  --chalk: #2652b8;
+  --tracing: #c8321f;
+  --tape: #f2c230;
+  --kraft: #c9a676;
+  --kraft-dark: #ad8a5a;
+  --display: Futura, 'Century Gothic', 'Avenir Next', 'Trebuchet MS', sans-serif;
+  --body: 'Avenir Next', Avenir, 'Segoe UI', 'Helvetica Neue', sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  /* Tokens consumed by the shared RadioGroup. */
+  --foreground: var(--graphite);
+  --primary: var(--tracing);
+  --focus-ring: var(--chalk);
+  font-family: var(--body);
+  color: var(--graphite);
+  background: var(--paper);
+  overflow-x: clip;
+}
+.ct *, .ct *::before, .ct *::after { box-sizing: border-box; }
+.ct a { color: inherit; }
+.ct :focus-visible { outline: 3px solid var(--chalk); outline-offset: 3px; }
+.ct-skip { position: absolute; left: 12px; top: -80px; z-index: 30; padding: 12px 16px; background: var(--graphite); color: var(--paper); }
+.ct-skip:focus { top: 12px; }
+.ct-kicker, .ct figcaption, .ct-env-meta, .ct-tape, .ct blockquote footer { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+.ct h1, .ct h2, .ct h3 { margin: 0; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: -.01em; }
+.ct h2 { font-size: clamp(40px, 5.4vw, 88px); line-height: .92; }
+.ct-section-head { display: flex; flex-direction: column; gap: 16px; }
+.ct-section-head > p:last-child:not(.ct-kicker) { max-width: 46ch; margin: 0; font-size: 18px; line-height: 1.5; }
+.ct-kicker { margin: 0; color: var(--chalk); }
+
+/* Navigation: a tape measure. Each section is a 30 cm segment with its number at the major tick. */
+.ct-tape { position: sticky; top: 0; z-index: 20; display: flex; align-items: stretch; min-height: 56px; background:
+  linear-gradient(var(--graphite), var(--graphite)) bottom / 100% 1px no-repeat,
+  repeating-linear-gradient(90deg, var(--graphite) 0 1px, transparent 1px 8px) bottom / 100% 7px no-repeat,
+  var(--tape); }
+.ct .ct-mark { display: flex; align-items: center; padding: 0 18px; background: var(--graphite); color: var(--tape); font-family: var(--display); font-size: 14px; font-weight: 700; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+.ct-tape nav { flex: 1; overflow-x: auto; scrollbar-width: none; }
+.ct-tape ol { display: flex; min-width: 640px; height: 100%; margin: 0; padding: 0; list-style: none; }
+.ct-tape li { flex: 1; border-left: 2px solid var(--graphite); }
+.ct-tape li a { display: flex; flex-direction: column; justify-content: flex-start; gap: 1px; height: 100%; padding: 6px 10px 12px; text-decoration: none; }
+.ct-tape li a span { color: var(--tracing); font-weight: 700; font-size: 13px; }
+.ct-tape li a:hover { background: rgb(255 255 255 / .35); }
+
+/* Draft hero: copy and measurements beside the live cutting table. */
+.ct-hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4vw; padding: 6vh 3vw 10vh; scroll-margin-top: 56px; }
+.ct-hero-copy { display: flex; flex-direction: column; gap: 22px; }
+.ct h1 { font-size: clamp(42px, 5.2vw, 88px); line-height: .92; }
+.ct h1 span { display: block; color: var(--chalk); }
+.ct-statement { margin: 0; font-size: 19px; }
+.ct-sliders { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; padding-top: 18px; border-top: 2px solid var(--graphite); }
+.ct-slider { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 0 12px; padding: 8px 0; border-bottom: 1px dashed #a9a594; }
+.ct-slider label { font-size: 15px; }
+.ct-slider output { font-family: var(--mono); font-size: 26px; font-weight: 600; line-height: 1; }
+.ct-slider output small { font-size: 12px; font-weight: 400; }
+.ct-slider input { grid-column: 1 / -1; width: 100%; height: 36px; margin: 0; accent-color: var(--tracing); cursor: ew-resize; }
+.ct-reset { align-self: flex-start; min-height: 44px; margin-top: 8px; padding: 0; border: 0; background: none; color: var(--chalk); font: inherit; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.ct-table { align-self: start; margin: 0; padding: 18px; border: 1px solid #b9b4a2; background:
+  repeating-linear-gradient(0deg, rgb(38 82 184 / .1) 0 1px, transparent 1px 22px),
+  repeating-linear-gradient(90deg, rgb(38 82 184 / .1) 0 1px, transparent 1px 22px),
+  var(--white); }
+.ct-table figcaption { margin-top: 10px; color: #55534b; text-transform: none; }
+.ct-draft { display: block; width: 100%; height: auto; overflow: visible; }
+.ct-piece { fill: rgb(243 240 230 / .75); stroke: var(--graphite); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+/* User-unit stroke here: pathLength dashes misbehave with non-scaling strokes. */
+.ct-draft .ct-piece { vector-effect: none; stroke-width: .42; stroke-dasharray: 1; animation: ct-draw 1.8s cubic-bezier(.6, 0, .2, 1) both; }
+.ct-draft g:nth-of-type(2) .ct-piece { animation-delay: .25s; }
+.ct-draft g:nth-of-type(3) .ct-piece { animation-delay: .5s; }
+@keyframes ct-draw { from { stroke-dashoffset: 1; fill-opacity: 0; } 70% { fill-opacity: 0; } }
+.ct-grain { stroke: var(--chalk); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+.ct-draft marker path { fill: var(--chalk); }
+.ct-fold { stroke: var(--tracing); stroke-width: 1.4px; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
+.ct-dim { stroke: var(--tracing); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.ct-label, .ct-dim-text { font-family: var(--mono); font-size: 2.8px; letter-spacing: .05em; fill: var(--graphite); }
+.ct-dim-text { fill: var(--tracing); text-anchor: middle; }
+
+/* Patterns: four kraft envelopes laid on the table. */
+.ct-patterns { padding: 12vh 3vw; border-top: 2px solid var(--graphite); scroll-margin-top: 56px; }
+.ct-envelopes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.4vw; margin: 8vh 0 0; padding: 0; list-style: none; }
+.ct-envelope { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 76px 20px 22px; background: var(--kraft); box-shadow: 0 1px 0 var(--kraft-dark), 0 10px 18px -14px rgb(30 30 28 / .6); }
+.ct-envelope::before { content: ''; position: absolute; inset: 0 0 auto; height: 64px; background: var(--kraft-dark); clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.ct-envelope:nth-child(odd) { transform: rotate(-1.6deg); }
+.ct-envelope:nth-child(even) { transform: rotate(1.4deg) translateY(5vh); }
+.ct-env-no { position: absolute; top: 6px; left: 14px; z-index: 1; font-family: var(--display); font-size: 40px; font-weight: 700; color: var(--paper); }
+.ct-envelope svg { width: 100%; height: auto; aspect-ratio: 5 / 6; padding: 10px; background: var(--white); fill: none; stroke: var(--graphite); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.ct-envelope h3 { font-size: 21px; line-height: 1; }
+.ct-envelope p { margin: 0; font-size: 15px; line-height: 1.45; }
+.ct-env-meta { margin-top: auto !important; padding-top: 10px; border-top: 1px solid var(--graphite); font-size: 11px !important; }
+
+/* Fittings: a grading nest of real people. */
+.ct-fittings { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6vh 5vw; padding: 14vh 3vw; background: var(--white); border-top: 2px solid var(--graphite); scroll-margin-top: 56px; }
+.ct-fittings .ct-section-head { grid-column: 1 / -1; }
+.ct-nest { width: 100%; max-height: 78vh; fill: none; }
+.ct-nest path { stroke: var(--graphite); stroke-width: 1.2px; stroke-opacity: .45; vector-effect: non-scaling-stroke; transition: stroke .3s, stroke-width .3s; }
+.ct-nest path[data-active='true'] { stroke: var(--tracing); stroke-width: 3px; stroke-opacity: 1; fill: rgb(200 50 31 / .07); }
+.ct-fitting-panel { display: flex; flex-direction: column; gap: 28px; align-self: center; }
+.ct-fitting-panel legend { margin-bottom: 8px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; color: var(--chalk); }
+.ct-fitting-panel label { font-size: 18px; border-bottom: 1px dashed #a9a594; }
+.ct-fitting-panel input { width: 18px; height: 18px; }
+.ct blockquote { margin: 0; padding-left: 20px; border-left: 4px solid var(--tracing); }
+.ct blockquote p { margin: 0 0 10px; font-size: clamp(20px, 1.9vw, 28px); line-height: 1.3; }
+.ct-try { align-self: flex-start; padding: 10px 0; color: var(--chalk); font-weight: 600; text-underline-offset: 5px; }
+
+/* Reading a piece: legend buttons highlight a marking on the drafted front. */
+.ct-reading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6vh 5vw; align-items: center; padding: 14vh 3vw; border-top: 2px solid var(--graphite); scroll-margin-top: 56px; }
+.ct-reading .ct-section-head { grid-column: 1 / -1; }
+.ct-piece-large { width: 100%; max-height: 82vh; overflow: visible; }
+.ct-piece-large .ct-piece { fill: var(--white); }
+.ct-piece-large g { fill: none; stroke: var(--graphite); stroke-width: 1.4px; stroke-opacity: .3; vector-effect: non-scaling-stroke; transition: stroke .2s, stroke-width .2s; }
+.ct-piece-large g * { vector-effect: non-scaling-stroke; }
+.ct-piece-large[data-mark='grain'] [data-key='grain'],
+.ct-piece-large[data-mark='notch'] [data-key='notch'],
+.ct-piece-large[data-mark='overlap'] [data-key='overlap'],
+.ct-piece-large[data-mark='hem'] [data-key='hem'] { stroke: var(--tracing); stroke-width: 4px; stroke-opacity: 1; }
+.ct-legend { display: flex; flex-direction: column; gap: 26px; }
+.ct-legend [role='group'] { display: flex; flex-direction: column; border-top: 2px solid var(--graphite); }
+.ct-legend button { display: flex; align-items: center; gap: 16px; min-height: 58px; padding: 8px 12px 8px 0; border: 0; border-bottom: 1px solid var(--graphite); background: none; color: var(--graphite); font-family: var(--display); font-size: clamp(18px, 1.8vw, 26px); font-weight: 700; text-align: left; text-transform: uppercase; cursor: pointer; transition: padding .2s; }
+.ct-legend button span { display: grid; place-items: center; width: 32px; height: 32px; border: 1.5px solid currentColor; border-radius: 50%; font-family: var(--mono); font-size: 13px; }
+.ct-legend button:hover { padding-left: 8px; }
+.ct-legend button[aria-pressed='true'] { padding-left: 12px; background: var(--graphite); color: var(--paper); }
+.ct-legend > p { min-height: 4.5em; margin: 0; font-size: 19px; line-height: 1.5; }
+
+/* Method: the instruction sheet folded into every envelope. */
+.ct-method { padding: 14vh 3vw; color: var(--paper); background: var(--chalk); scroll-margin-top: 56px; }
+.ct-method h2 { font-size: clamp(64px, 12vw, 200px); line-height: .8; }
+.ct-method-intro { margin: 18px 0 8vh; font-family: var(--mono); font-size: 13px; text-transform: uppercase; }
+.ct-method ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 5vw; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.ct-method li { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: start; padding: 22px 0; border-top: 1px solid rgb(243 240 230 / .45); font-size: clamp(19px, 1.7vw, 25px); line-height: 1.35; counter-increment: step; }
+.ct-method li::before { content: counter(step); display: grid; place-items: center; width: 52px; height: 52px; border: 2px solid var(--paper); border-radius: 50%; font-family: var(--display); font-size: 24px; font-weight: 700; }
+
+/* Footer: the selvedge, printed with the mill's name. */
+.ct-selvedge { padding: 0 0 28px; background: var(--paper); }
+.ct-selvedge-print { margin: 0 0 22px; padding: 14px 0 12px; overflow: hidden; white-space: nowrap; color: var(--tracing); font-family: var(--mono); font-size: 12px; letter-spacing: .12em; background: radial-gradient(circle, var(--graphite) 1.5px, transparent 2px) 0 3px / 18px 8px repeat-x, var(--white); border-bottom: 2px solid var(--graphite); }
+.ct-selvedge > p:last-child { margin: 0 3vw; font-size: 13px; }
+
+@media (max-width: 960px) {
+  .ct-hero, .ct-fittings, .ct-reading { grid-template-columns: 1fr; }
+  .ct-table { order: -1; }
+  .ct-envelopes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6vw 4vw; }
+  .ct-method ol { grid-template-columns: 1fr; }
+  .ct-piece-large { max-height: 70vh; }
+}
+@media (max-width: 560px) {
+  .ct .ct-mark { flex-shrink: 0; padding: 0 10px; font-size: 10px; letter-spacing: .03em; white-space: normal; line-height: 1.1; }
+  .ct-hero, .ct-patterns, .ct-fittings, .ct-reading, .ct-method { padding-left: 5vw; padding-right: 5vw; }
+  .ct-table { padding: 8px; }
+  .ct-envelopes { grid-template-columns: 1fr; gap: 8vh; }
+  .ct-envelope:nth-child(even) { transform: rotate(1.4deg); }
+  .ct-method li { grid-template-columns: 52px 1fr; }
+  .ct-method li::before { width: 44px; height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ct *, .ct *::before, .ct *::after { animation: none !important; transition: none !important; }
+}

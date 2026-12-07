@@ -1,0 +1,85 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "date": "2026-12-07T12:34:26.902Z",
+  "browsers": [
+    {
+      "name": "webkit",
+      "version": "27.2",
+      "status": "passed"
+    }
+  ],
+  "cases": [
+    {
+      "browser": "webkit",
+      "width": 320,
+      "keyboard": "passed",
+      "menu": "passed",
+      "collection": "passed",
+      "sixFrames": "passed",
+      "detailTabs": "passed",
+      "photos": "natural colour; no flat mockup/collage",
+      "focus": "passed",
+      "axe": "passed",
+      "motion": "passed",
+      "overflow": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 375,
+      "keyboard": "passed",
+      "menu": "passed",
+      "collection": "passed",
+      "sixFrames": "passed",
+      "detailTabs": "passed",
+      "photos": "natural colour; no flat mockup/collage",
+      "focus": "passed",
+      "axe": "passed",
+      "motion": "passed",
+      "overflow": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 768,
+      "keyboard": "passed",
+      "menu": "passed",
+      "collection": "passed",
+      "sixFrames": "passed",
+      "detailTabs": "passed",
+      "photos": "natural colour; no flat mockup/collage",
+      "focus": "passed",
+      "axe": "passed",
+      "motion": "passed",
+      "overflow": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 1024,
+      "keyboard": "passed",
+      "menu": "passed",
+      "collection": "passed",
+      "sixFrames": "passed",
+      "detailTabs": "passed",
+      "photos": "natural colour; no flat mockup/collage",
+      "focus": "passed",
+      "axe": "passed",
+      "motion": "passed",
+      "overflow": "passed"
+    },
+    {
+      "browser": "webkit",
+      "width": 1440,
+      "keyboard": "passed",
+      "menu": "passed",
+      "collection": "passed",
+      "sixFrames": "passed",
+      "detailTabs": "passed",
+      "photos": "natural colour; no flat mockup/collage",
+      "focus": "passed",
+      "axe": "passed",
+      "motion": "passed",
+      "overflow": "passed"
+    }
+  ],
+  "preserved": 258,
+  "errors": []
+}

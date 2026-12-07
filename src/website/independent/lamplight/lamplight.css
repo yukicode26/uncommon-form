@@ -1,0 +1,146 @@
+/* LAMPLIGHT — a shadow theatre. One warm lamp, black stage, bone type, oxblood curtain. Scoped to .lp. */
+.lp {
+  --black: #0d0b0a;
+  --wall: #1c1814;
+  --lamp: 38;
+  --amber: #ffb648;
+  --bone: #efe5d3;
+  --smoke: #9a8f80;
+  --oxblood: #6b1a1d;
+  --serif: Baskerville, 'Big Caslon', 'Libre Baskerville', 'Times New Roman', serif;
+  --caps: 'Gill Sans', 'Gill Sans MT', 'Avenir Next', 'Segoe UI', sans-serif;
+  --focus-ring: var(--amber);
+  font-family: var(--serif);
+  color: var(--bone);
+  background: var(--black);
+  overflow-x: clip;
+}
+.lp *, .lp *::before, .lp *::after { box-sizing: border-box; }
+.lp a { color: inherit; }
+.lp :focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+.lp button { font: inherit; cursor: pointer; }
+.lp-skip { position: absolute; left: 12px; top: -80px; z-index: 40; padding: 12px 16px; background: var(--amber); color: var(--black); }
+.lp-skip:focus { top: 12px; }
+.lp-act-no, .lp-header p, .lp-console, .lp-cast span, .lp-scene-bar span, .lp dt { font-family: var(--caps); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+.lp h2 { margin: 0; font-size: clamp(44px, 6vw, 100px); font-weight: 400; font-style: italic; line-height: 1; }
+.lp-act-no { margin: 0 0 14px; color: var(--amber); }
+.lp h2.lp-act-no { font-size: 12px; font-style: normal; line-height: 1.5; }
+
+/* Header floats over the stage; the programme opens as a playbill. */
+.lp-header { position: absolute; top: 0; left: 0; right: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 3vw; }
+.lp-mark { font-size: 17px; letter-spacing: .3em; text-decoration: none; text-transform: uppercase; }
+.lp-header p { margin: 0; color: var(--smoke); }
+.lp-header button { padding: 10px 18px; border: 1px solid var(--bone); border-radius: 0; background: transparent; color: var(--bone); font-family: var(--caps); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+.lp-header button:hover { background: var(--bone); color: var(--black); }
+/* The shared Dialog is portalled outside .lp, so it is restyled by its contents. */
+div:has(> [role='dialog'] .lp-programme) { border-radius: 0; border-color: var(--oxblood); background: #120f0d; color: #efe5d3; box-shadow: 0 0 0 1px #6b1a1d, 0 30px 80px #000; }
+[role='dialog']:has(.lp-programme) h2 { font-family: Baskerville, 'Big Caslon', 'Times New Roman', serif; font-size: 34px; font-style: italic; }
+[role='dialog']:has(.lp-programme) p { color: #b7ab99; font-family: Baskerville, 'Times New Roman', serif; font-style: italic; }
+[role='dialog']:has(.lp-programme) button { border-radius: 0; }
+.lp-programme { margin: 8px 0 0; padding: 0; list-style: none; font-family: Baskerville, 'Big Caslon', 'Times New Roman', serif; }
+.lp-programme a { display: flex; gap: 18px; align-items: baseline; padding: 12px 0; border-top: 1px solid #3a302a; color: #efe5d3; font-size: 22px; text-decoration: none; }
+.lp-programme a:hover { color: #ffb648; }
+.lp-programme a:focus-visible { outline: 2px solid #ffb648; outline-offset: 2px; }
+.lp-programme span { width: 76px; color: #ffb648; font-family: 'Gill Sans', 'Avenir Next', sans-serif; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; }
+
+/* Stage: the lamp lights the wall; players throw shadows away from it. */
+.lp-stage { position: relative; isolation: isolate; overflow: hidden; background:
+  radial-gradient(ellipse 30% 20% at calc(var(--lamp) * 1%) 92%, rgb(255 182 72 / .35), transparent 70%),
+  linear-gradient(to bottom, transparent 78%, #070605 78%),
+  radial-gradient(ellipse 55% 75% at calc(var(--lamp) * 1%) 85%, #6e5233 0%, #33271c 38%, var(--wall) 70%); touch-action: pan-y; }
+.lp-hero { height: max(640px, 100svh); }
+.lp-title { position: absolute; top: 16%; left: 0; right: 0; z-index: 0; margin: 0; padding: 0 3vw; font-size: clamp(64px, 13.5vw, 230px); font-weight: 400; line-height: .9; letter-spacing: -.02em; text-align: center;
+  background: radial-gradient(circle at calc(var(--lamp) * 1%) 120%, #ffe2b0 0%, #c69a62 30%, #7d6c5a 62%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lp-title em { font-style: italic; }
+.lp-player { position: absolute; bottom: 22%; z-index: 2; width: calc(clamp(90px, 11vw, 170px) * var(--s, 1)); aspect-ratio: 100 / 260; transform: translateX(-50%); }
+.lp-player svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.lp-body path { fill: #050404; }
+.lp-shadow { z-index: -1; transform-origin: 50% 97%; transform: translateX(calc(var(--dx) * .55vw)) skewX(calc(var(--dx) * -.45deg)) scale(1.55, 1.5); opacity: .7; filter: blur(2.5px); transition: transform .18s linear; }
+.lp-shadow path { fill: #000; }
+.lp-bulb { position: absolute; bottom: 9%; left: calc(var(--lamp) * 1%); z-index: 3; width: 22px; height: 22px; border-radius: 50%; background: #fff3d6; box-shadow: 0 0 22px 8px rgb(255 182 72 / .75), 0 0 90px 30px rgb(255 182 72 / .3); transform: translateX(-50%); transition: left .18s linear; }
+.lp-console { position: absolute; left: 3vw; bottom: 4vh; z-index: 5; display: grid; grid-template-columns: auto minmax(140px, 240px); align-items: center; gap: 8px 16px; color: var(--smoke); }
+.lp-console label { color: var(--amber); }
+.lp-console input { width: 100%; height: 32px; accent-color: var(--amber); }
+.lp-console p { grid-column: 1 / -1; max-width: 340px; margin: 0; font-size: 11px; letter-spacing: .12em; line-height: 1.6; text-transform: none; }
+.lp-statement { position: absolute; right: 3vw; bottom: 4vh; z-index: 5; margin: 0; font-size: clamp(20px, 2vw, 30px); font-style: italic; line-height: 1.25; text-align: right; }
+
+/* Acts share only their numbering; each composes its own stage. */
+.lp-act { padding: 16vh 3vw; scroll-margin-top: 0; }
+
+/* Act I: the company in a row; the selected player gets the spot. */
+.lp-row { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2vw; margin-top: 8vh; padding: 6vh 2vw 0; border-bottom: 1px solid #3a302a; background: radial-gradient(ellipse 13% 70% at var(--spot) 60%, rgb(255 182 72 / .28), transparent 80%); transition: background-position .4s; }
+.lp-cast { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 0 0 22px; border: 0; background: none; color: var(--smoke); }
+.lp-cast svg { width: min(100%, 150px); height: auto; aspect-ratio: 100 / 260; }
+.lp-cast path { fill: #2d2620; transition: fill .3s; }
+.lp-cast:hover path { fill: #4a3e33; }
+.lp-cast[aria-pressed='true'] path { fill: #050404; filter: drop-shadow(0 0 18px rgb(255 182 72 / .55)); }
+.lp-cast[aria-pressed='true'] span { color: var(--amber); }
+.lp-cast:focus-visible { outline-offset: -2px; }
+.lp-caption { max-width: 42ch; margin: 6vh 0 0 auto; font-size: clamp(20px, 1.9vw, 28px); line-height: 1.4; }
+.lp-caption strong { font-weight: 400; font-style: italic; color: var(--amber); }
+
+/* Act II: tableaux behind an oxblood curtain. */
+.lp-small-stage { --lamp: 50; height: clamp(380px, 62vh, 640px); margin-top: 6vh; border: 1px solid #2a231e; }
+.lp-small-stage .lp-player { width: calc(clamp(70px, 9vw, 140px) * var(--s, 1)); bottom: 22%; }
+.lp-curtain { position: absolute; top: 0; bottom: 0; z-index: 8; width: 51%; background: repeating-linear-gradient(90deg, #5a1518 0 18px, #7a2023 18px 30px, #5a1518 30px 44px); transition: transform .5s cubic-bezier(.7, 0, .3, 1); }
+.lp-curtain-left { left: 0; transform: translateX(-100%); }
+.lp-curtain-right { right: 0; transform: translateX(100%); }
+.lp-small-stage[data-curtain='true'] .lp-curtain { transform: none; }
+.lp-scene-bar { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 3vw; padding-top: 24px; }
+.lp-scene-bar p { margin: 0; font-size: clamp(19px, 1.8vw, 26px); text-align: center; }
+.lp-scene-bar span { display: block; margin-bottom: 6px; color: var(--amber); }
+.lp-scene-bar button { min-height: 48px; padding: 0 18px; border: 1px solid var(--bone); background: transparent; color: var(--bone); font-family: var(--caps); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; }
+.lp-scene-bar button:hover { background: var(--bone); color: var(--black); }
+
+/* Act III: a spotlight reveals the quilting; the rest stays dark. */
+.lp-under { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6vw; align-items: center; background: #080706; }
+.lp-under-copy { display: flex; flex-direction: column; gap: 22px; }
+.lp-under-copy > p { margin: 0; font-size: 19px; line-height: 1.5; }
+.lp-details { display: flex; flex-direction: column; border-top: 1px solid #3a302a; }
+.lp-details button { min-height: 54px; padding: 0; border: 0; border-bottom: 1px solid #3a302a; background: none; color: var(--smoke); font-size: 22px; font-style: italic; text-align: left; transition: color .2s, padding .2s; }
+.lp-details button:hover { color: var(--bone); }
+.lp-details button[aria-pressed='true'] { padding-left: 14px; color: var(--amber); }
+.lp .lp-detail-text { min-height: 5em; font-size: 18px; }
+.lp-specimen { justify-self: center; width: min(100%, 360px); touch-action: pan-y; cursor: crosshair; }
+.lp-specimen svg { display: block; width: 100%; height: auto; overflow: visible; }
+.lp-lit { -webkit-mask: radial-gradient(circle at var(--x) var(--y), #000 0 13%, transparent 24%); mask: radial-gradient(circle at var(--x) var(--y), #000 0 13%, transparent 24%); mask-size: 100% 100%; filter: drop-shadow(0 0 30px rgb(255 182 72 / .4)); }
+
+/* Epilogue: each line in its own pool of light, stepping across the stage. */
+.lp-monologue { display: flex; flex-direction: column; gap: 9vh; padding-bottom: 20vh; }
+.lp-monologue > p { max-width: 16ch; margin: 0; padding: 4vh 3vw; font-size: clamp(34px, 4.6vw, 76px); line-height: 1.08; background: radial-gradient(ellipse 60% 70% at 50% 60%, rgb(255 182 72 / .13), transparent 70%); }
+.lp-monologue > p:nth-of-type(2) { align-self: flex-end; text-align: right; }
+.lp-monologue > p:nth-of-type(3) { margin-left: 12vw; }
+.lp-monologue > p:nth-of-type(4) { align-self: flex-end; color: var(--amber); }
+
+/* Curtain call. */
+.lp-curtain-call { display: grid; grid-template-columns: 1fr auto; gap: 30px 4vw; padding: 12vh 3vw 6vh; background: repeating-linear-gradient(90deg, #4f1215 0 22px, #64191c 22px 36px, #4f1215 36px 52px); }
+.lp-call-title { grid-column: 1 / -1; margin: 0; font-size: clamp(72px, 14vw, 240px); font-style: italic; line-height: .9; }
+.lp dl { margin: 0; }
+.lp dl div { display: flex; gap: 20px; padding: 8px 0; border-bottom: 1px solid rgb(239 229 211 / .35); }
+.lp dt { width: 120px; padding-top: 4px; }
+.lp dd { margin: 0; font-size: 20px; font-style: italic; }
+.lp-curtain-call ol { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; list-style: none; font-family: var(--caps); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; }
+.lp-curtain-call ol a { display: inline-block; padding: 8px 0; }
+.lp-fine { grid-column: 1 / -1; margin: 4vh 0 0; font-family: var(--caps); font-size: 12px; letter-spacing: .08em; }
+
+@media (max-width: 860px) {
+  .lp-header p { display: none; }
+  .lp-title { top: 14%; font-size: 17vw; }
+  .lp-player { width: calc(26vw * var(--s, 1)); bottom: 26%; }
+  .lp-console { right: 5vw; bottom: 3vh; grid-template-columns: auto 1fr; }
+  .lp-statement { top: auto; bottom: 15vh; right: 5vw; font-size: 18px; }
+  .lp-console p { display: none; }
+  .lp-row { grid-template-columns: repeat(5, minmax(64px, 1fr)); overflow-x: auto; padding-inline: 0; }
+  .lp-cast span { font-size: 10px; letter-spacing: .12em; text-align: center; }
+  .lp-small-stage .lp-player { width: calc(22vw * var(--s, 1)); }
+  .lp-scene-bar { grid-template-columns: 1fr 1fr; }
+  .lp-scene-bar p { grid-column: 1 / -1; grid-row: 1; }
+  .lp-under { grid-template-columns: 1fr; }
+  .lp-specimen { width: 70vw; }
+  .lp-act { padding: 12vh 5vw; }
+  .lp-monologue > p:nth-of-type(3) { margin-left: 0; }
+  .lp-curtain-call { grid-template-columns: 1fr; padding-inline: 5vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp *, .lp *::before, .lp *::after { transition: none !important; animation: none !important; }
+}

@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve upstream font license bytes, including line endings and trailing spaces.
+public/fashion-assets-v2/fonts/Anton-OFL.txt -text whitespace=-blank-at-eol
+public/fonts/Arimo-OFL.txt -text whitespace=-blank-at-eol

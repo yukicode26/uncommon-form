@@ -1,0 +1,14 @@
+[
+  {
+    "width": 375,
+    "approvedSha256": "f94a023d9b92ceb428e405fbe3512b111ab218ec2ec6b63d74ef8bc327c0a823",
+    "productionSha256": "f94a023d9b92ceb428e405fbe3512b111ab218ec2ec6b63d74ef8bc327c0a823",
+    "identical": true
+  },
+  {
+    "width": 1440,
+    "approvedSha256": "6fec14c4ddbcd568c4ef74c8dd2d3b20f65b97bec570206f750d871222042af0",
+    "productionSha256": "6fec14c4ddbcd568c4ef74c8dd2d3b20f65b97bec570206f750d871222042af0",
+    "identical": true
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-07T12:52:48.273Z",
+  "base": "http://127.0.0.1:4174",
+  "results": [
+    {
+      "width": 375,
+      "browser": "159.0.8154.6",
+      "network": "40ms latency, 1.6Mbps download, cold cache, DPR1; local lab only; no CPU throttle",
+      "lcpMs": 1932,
+      "cls": 0.004045356378600823,
+      "initialLoadedImages": 6,
+      "imageCount": 13,
+      "initialResourceBytes": 714053,
+      "allScrolledResourceBytes": 1002269,
+      "hero": {
+        "source": "http://127.0.0.1:4174/fashion-assets-v2/optimized/campaign-seated-steps-640.webp",
+        "width": 375
+      },
+      "sectionGeometryStable": true,
+      "externalRequests": [],
+      "failures": [],
+      "resources": [
+        {
+          "path": "/fashion-assets-v2/fonts/Anton-Regular.ttf",
+          "bytes": 130624,
+          "duration": 1894,
+          "start": 71
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-seated-steps-640.webp",
+          "bytes": 107552,
+          "duration": 1743,
+          "start": 71
+        },
+        {
+          "path": "/assets/main-xCJW6R7Z.js",
+          "bytes": 539,
+          "duration": 62,
+          "start": 71
+        },
+        {
+          "path": "/assets/src-Bax8ckFf.css",
+          "bytes": 5668,
+          "duration": 198,
+          "start": 71
+        },
+        {
+          "path": "/assets/RawFormV2-Cmd127DA.js",
+          "bytes": 4691,
+          "duration": 257,
+          "start": 71
+        },
+        {
+          "path": "/assets/src-BWqd7gFo.js",
+          "bytes": 111044,
+          "duration": 1795,
+          "start": 71
+        },
+        {
+          "path": "/assets/RawFormV2-Bkw287Bq.css",
+          "bytes": 3801,
+          "duration": 153,
+          "start": 72
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-sculptural-mid-portrait-640.webp",
+          "bytes": 93130,
+          "duration": 1446,
+          "start": 1921
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-standing-full-length-640.webp",
+          "bytes": 125260,
+          "duration": 1776,
+          "start": 1921
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-column-lean-640.webp",
+          "bytes": 131744,
+          "duration": 1806,
+          "start": 1921
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "browser": "159.0.8154.6",
+      "network": "40ms latency, 1.6Mbps download, cold cache, DPR1; local lab only; no CPU throttle",
+      "lcpMs": 4352,
+      "cls": 0.0128125,
+      "initialLoadedImages": 4,
+      "imageCount": 13,
+      "initialResourceBytes": 852029,
+      "allScrolledResourceBytes": 1287353,
+      "hero": {
+        "source": "http://127.0.0.1:4174/fashion-assets-v2/optimized/campaign-seated-steps-1024.webp",
+        "width": 1036
+      },
+      "sectionGeometryStable": true,
+      "externalRequests": [],
+      "failures": [],
+      "resources": [
+        {
+          "path": "/fashion-assets-v2/fonts/Anton-Regular.ttf",
+          "bytes": 130624,
+          "duration": 2120,
+          "start": 56
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-seated-steps-1024.webp",
+          "bytes": 245528,
+          "duration": 4286,
+          "start": 56
+        },
+        {
+          "path": "/assets/main-xCJW6R7Z.js",
+          "bytes": 539,
+          "duration": 65,
+          "start": 56
+        },
+        {
+          "path": "/assets/src-Bax8ckFf.css",
+          "bytes": 5668,
+          "duration": 200,
+          "start": 56
+        },
+        {
+          "path": "/assets/RawFormV2-Cmd127DA.js",
+          "bytes": 4691,
+          "duration": 260,
+          "start": 56
+        },
+        {
+          "path": "/assets/src-BWqd7gFo.js",
+          "bytes": 111044,
+          "duration": 1820,
+          "start": 56
+        },
+        {
+          "path": "/assets/RawFormV2-Bkw287Bq.css",
+          "bytes": 3801,
+          "duration": 154,
+          "start": 56
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-standing-full-length-640.webp",
+          "bytes": 125260,
+          "duration": 2430,
+          "start": 1936
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-sculptural-mid-portrait-640.webp",
+          "bytes": 93130,
+          "duration": 1964,
+          "start": 1936
+        },
+        {
+          "path": "/fashion-assets-v2/optimized/campaign-column-lean-640.webp",
+          "bytes": 131744,
+          "duration": 2467,
+          "start": 1936
+        }
+      ]
+    }
+  ]
+}

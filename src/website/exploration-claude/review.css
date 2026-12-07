@@ -1,0 +1,27 @@
+/* Neutral review chrome. Kept plain so it does not compete with the directions. */
+.rv-bar, .rv-index { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12px; }
+.rv-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 8px 2vw; background: #000; color: #fff; }
+.rv-bar a { color: inherit; padding: 4px 0; }
+.rv-bar nav { display: flex; gap: 18px; }
+.rv-bar [aria-current='page'] { text-decoration: underline; text-underline-offset: 4px; }
+.rv-bar :focus-visible, .rv-index :focus-visible { outline: 3px solid #e8f229; outline-offset: 2px; }
+@media (max-width: 600px) { .rv-bar nav span { display: none; } }
+
+.rv-index { min-height: 100svh; padding: 5vh 4vw; background: #0d0d0d; color: #eee; }
+.rv-index h1 { max-width: 900px; margin: 2vh 0 6vh; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: clamp(32px, 4.4vw, 64px); font-weight: 700; line-height: 1; letter-spacing: -.03em; }
+.rv-index ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2vw; margin: 0 0 5vh; padding: 0; list-style: none; }
+.rv-index a { color: inherit; }
+.rv-card a { position: relative; background: inherit; display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 16px; text-decoration: none; }
+.rv-card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; }
+.rv-card strong { font-size: 26px; line-height: 1; }
+.rv-letter { position: absolute; top: 16px; left: 16px; padding: 4px 8px; background: inherit; font-size: 14px; }
+.rv-index > p a { text-decoration: underline; text-underline-offset: 3px; }
+.rv-card a:hover strong { text-decoration: underline; }
+.rv-raw a { background: #ecebe5; color: #121212; }
+.rv-raw strong { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 900; text-transform: uppercase; letter-spacing: -.04em; }
+.rv-raw img { filter: contrast(1.08); }
+.rv-sculpture a { background: #f2ede3; color: #2d2a25; }
+.rv-sculpture strong { font-family: 'Iowan Old Style', Palatino, Georgia, serif; font-weight: 400; font-style: italic; }
+.rv-chaos a { background: #1f3fd6; color: #fff; }
+.rv-chaos strong { font-family: 'Arial Black', Arial, sans-serif; color: #e8f229; text-transform: uppercase; }
+@media (max-width: 760px) { .rv-index ul { grid-template-columns: 1fr; gap: 5vh; } }

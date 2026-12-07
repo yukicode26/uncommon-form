@@ -1,0 +1,56 @@
+[
+  {
+    "file": "coat-0-320.webp",
+    "width": 320,
+    "height": 640,
+    "bytes": 50900,
+    "source": "raw-0.jpg",
+    "sourceWidth": 512,
+    "upscaled": false
+  },
+  {
+    "file": "coat-0-512.webp",
+    "width": 512,
+    "height": 1024,
+    "bytes": 125886,
+    "source": "raw-0.jpg",
+    "sourceWidth": 512,
+    "upscaled": false
+  },
+  {
+    "file": "coat-1-320.webp",
+    "width": 320,
+    "height": 640,
+    "bytes": 38314,
+    "source": "raw-1.jpg",
+    "sourceWidth": 512,
+    "upscaled": false
+  },
+  {
+    "file": "coat-1-512.webp",
+    "width": 512,
+    "height": 1024,
+    "bytes": 103644,
+    "source": "raw-1.jpg",
+    "sourceWidth": 512,
+    "upscaled": false
+  },
+  {
+    "file": "coat-2-320.webp",
+    "width": 320,
+    "height": 640,
+    "bytes": 38386,
+    "source": "raw-2.jpg",
+    "sourceWidth": 512,
+    "upscaled": false
+  },
+  {
+    "file": "coat-2-512.webp",
+    "width": 512,
+    "height": 1024,
+    "bytes": 106668,
+    "source": "raw-2.jpg",
+    "sourceWidth": 512,
+    "upscaled": false
+  }
+]

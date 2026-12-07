@@ -1,0 +1,173 @@
+{
+  "base": "http://127.0.0.1:5173",
+  "date": "2026-12-07T00:30:40.962Z",
+  "cases": [
+    {
+      "concept": "raw",
+      "width": 320,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "menu checked"
+    },
+    {
+      "concept": "raw",
+      "width": 375,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "menu checked"
+    },
+    {
+      "concept": "raw",
+      "width": 768,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "raw",
+      "width": 1024,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "raw",
+      "width": 1440,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "sculpture",
+      "width": 320,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "sculpture",
+      "width": 375,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "sculpture",
+      "width": 768,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "sculpture",
+      "width": 1024,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "sculpture",
+      "width": 1440,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "chaos",
+      "width": 320,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "chaos",
+      "width": 375,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "chaos",
+      "width": 768,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "chaos",
+      "width": 1024,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    },
+    {
+      "concept": "chaos",
+      "width": 1440,
+      "overflow": "passed",
+      "images": "loaded",
+      "interaction": "passed",
+      "focus": "visible",
+      "axe": "passed",
+      "reducedMotion": "passed",
+      "anchors": "passed"
+    }
+  ],
+  "originalPrototypes": "load",
+  "consoleErrors": []
+}

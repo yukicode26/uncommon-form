@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-07T12:39:23.101Z",
+  "repository": {
+    "files": [
+      "src/App.tsx",
+      "src/main.tsx",
+      "src/components/fieldControlStyles.ts",
+      "src/components/index.ts",
+      "src/components/Accordion/Accordion.tsx",
+      "src/components/Alert/Alert.tsx",
+      "src/components/Badge/Badge.tsx",
+      "src/components/Button/Button.tsx",
+      "src/components/Card/Card.tsx",
+      "src/components/Checkbox/Checkbox.tsx",
+      "src/components/Container/Container.tsx",
+      "src/components/Dialog/Dialog.tsx",
+      "src/components/FormField/FormField.tsx",
+      "src/components/Input/Input.tsx",
+      "src/components/RadioGroup/RadioGroup.tsx",
+      "src/components/Section/Section.tsx",
+      "src/components/Select/Select.tsx",
+      "src/components/Switch/Switch.tsx",
+      "src/components/Tabs/Tabs.tsx",
+      "src/components/Textarea/Textarea.tsx",
+      "src/examples/ContactForm.tsx",
+      "src/examples/LandingPage.tsx",
+      "src/examples/LoginForm.tsx",
+      "src/examples/SettingsPanel.tsx",
+      "src/examples/SignupForm.tsx",
+      "src/website/exploration/Exploration.tsx",
+      "src/website/exploration/main.tsx",
+      "src/website/exploration-claude/BeautifulChaos.tsx",
+      "src/website/exploration-claude/LivingSculpture.tsx",
+      "src/website/exploration-claude/RawForm.tsx",
+      "src/website/exploration-claude/Review.tsx",
+      "src/website/exploration-claude/content.ts",
+      "src/website/exploration-claude/main.tsx",
+      "src/website/independent/Compare.tsx",
+      "src/website/independent/main.tsx",
+      "src/website/independent/cut/CutToYou.tsx",
+      "src/website/independent/cut/draft.ts",
+      "src/website/independent/lamplight/Lamplight.tsx",
+      "src/website/independent/lamplight/figures.ts",
+      "src/website/independent/unclaimed/Unclaimed.tsx",
+      "src/website/production/RawFormPage.tsx",
+      "src/website/production/content.ts",
+      "src/website/production/photographs.ts",
+      "src/website/raw-form-v2/RawFormV2.tsx",
+      "src/website/raw-form-v2/main.tsx",
+      "src/website/raw-form-v2/photos.ts"
+    ],
+    "summary": {
+      "statements": {
+        "total": 549,
+        "covered": 463,
+        "skipped": 0,
+        "pct": 84.33
+      },
+      "branches": {
+        "total": 267,
+        "covered": 209,
+        "skipped": 0,
+        "pct": 78.27
+      },
+      "functions": {
+        "total": 206,
+        "covered": 168,
+        "skipped": 0,
+        "pct": 81.55
+      },
+      "lines": {
+        "total": 446,
+        "covered": 387,
+        "skipped": 0,
+        "pct": 86.77
+      }
+    }
+  },
+  "v2FeatureAndEntry": {
+    "files": [
+      "src/website/raw-form-v2/RawFormV2.tsx",
+      "src/website/raw-form-v2/main.tsx",
+      "src/website/raw-form-v2/photos.ts"
+    ],
+    "summary": {
+      "statements": {
+        "total": 48,
+        "covered": 47,
+        "skipped": 0,
+        "pct": 97.91
+      },
+      "branches": {
+        "total": 30,
+        "covered": 26,
+        "skipped": 0,
+        "pct": 86.66
+      },
+      "functions": {
+        "total": 18,
+        "covered": 18,
+        "skipped": 0,
+        "pct": 100
+      },
+      "lines": {
+        "total": 34,
+        "covered": 33,
+        "skipped": 0,
+        "pct": 97.05
+      }
+    }
+  },
+  "v2IncludingSharedButtonAndTabs": {
+    "files": [
+      "src/components/Button/Button.tsx",
+      "src/components/Tabs/Tabs.tsx",
+      "src/website/raw-form-v2/RawFormV2.tsx",
+      "src/website/raw-form-v2/main.tsx",
+      "src/website/raw-form-v2/photos.ts"
+    ],
+    "summary": {
+      "statements": {
+        "total": 58,
+        "covered": 57,
+        "skipped": 0,
+        "pct": 98.27
+      },
+      "branches": {
+        "total": 42,
+        "covered": 37,
+        "skipped": 0,
+        "pct": 88.09
+      },
+      "functions": {
+        "total": 23,
+        "covered": 23,
+        "skipped": 0,
+        "pct": 100
+      },
+      "lines": {
+        "total": 43,
+        "covered": 42,
+        "skipped": 0,
+        "pct": 97.67
+      }
+    }
+  },
+  "note": "One all-project coverage run; nothing excluded for these summaries. The V2 entry, root production entry and historical exploration mounts remain included, even when unexecuted by stories. Browser verification is reported separately and is not added to instrumented coverage."
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "originalName": "Monochrome Architectural Walkaway.png",
+    "stem": "offset-coat-rear-walk",
+    "purpose": "Lookbook frame 2; rear-view editorial, not a trouser product photo",
+    "sourceBytes": 2103913,
+    "sha256": "57aab08035d5260a9a9505bf1568ab3655e12b67e8fe5e9205dd1a1fed6d42a9"
+  },
+  {
+    "originalName": "Brutalist Shadow Couture.png",
+    "stem": "offset-coat-walking-silhouette",
+    "purpose": "Hero and lookbook frame 1; full-body walking silhouette",
+    "sourceBytes": 2369598,
+    "sha256": "93d1e7476edddf244f322047343be73078bae5cb2afb13e5faf28c8991b28d98"
+  },
+  {
+    "originalName": "Monochrome High-Collar Editorial Portrait.png",
+    "stem": "offset-coat-high-collar-landscape",
+    "purpose": "Reserve landscape editorial portrait; wide composition unsuitable for existing tall slots",
+    "sourceBytes": 1877873,
+    "sha256": "0ffdd9bf5d80a000e8fd2984bc030110df65bbde612f45f542aae2a1c782e168"
+  },
+  {
+    "originalName": "Textured Wool Coat Stitching.png",
+    "stem": "offset-coat-stitching-close-up",
+    "purpose": "Garment detail and lookbook frame 3; stitching, fold and fabric texture; fibre content unverified",
+    "sourceBytes": 3041599,
+    "sha256": "8c5bfa4544bb4652df14fed39c244af281acaf2b77ebc856a5b5830985ee1f13"
+  },
+  {
+    "originalName": "Monochrome Dramatic Coat Portrait.png",
+    "stem": "offset-coat-wall-portrait",
+    "purpose": "Reserve editorial portrait; neckline and sleeve differ from the selected walking shot",
+    "sourceBytes": 2399519,
+    "sha256": "3cafe46419a9ce7c34eed7db371a7944baf49fddcfb7f2a485b2997a677f88f5"
+  },
+  {
+    "originalName": "Architectural Shadows, Sculpted Silhouette.png",
+    "stem": "offset-coat-sculptural-sleeve-portrait",
+    "purpose": "Reserve art-direction portrait; exaggerated sleeve/neckline differ from selected walking shot",
+    "sourceBytes": 2109464,
+    "sha256": "be02e20192ef497afc3c1319e4159ed1854de9074d1eef866577460c2f77cd05"
+  },
+  {
+    "originalName": "Monochrome Concrete Couture.png",
+    "stem": "offset-coat-seated-editorial",
+    "purpose": "Featured collection photograph, explicitly captioned Offset Coat",
+    "sourceBytes": 2263929,
+    "sha256": "65e1d7752a29bb89ec7c791f22132719155db2b8380109cf7201eaf064431e0c"
+  }
+]

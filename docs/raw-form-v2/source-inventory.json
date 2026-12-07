@@ -1,0 +1,58 @@
+[
+  {
+    "originalName": "Uncommon Form_ Raw Silhouettes.png",
+    "stem": "raw-form-v2-design-mockup",
+    "role": "reference",
+    "bytes": 2051726,
+    "sha256": "133775aab93ad6a251329826e1330c0552beb54e80c195ebce1ed075db3b4bde"
+  },
+  {
+    "originalName": "Monochrome Draped Coat Editorial.png",
+    "stem": "campaign-detail-collage",
+    "role": "collage",
+    "bytes": 2336220,
+    "sha256": "0988e9b5a55ba7887a887417fa17411e11876be5403b2825bb83f0471398d26b"
+  },
+  {
+    "originalName": "Sculptural Blackwear in Concrete Shadows-1.png",
+    "stem": "campaign-seated-steps",
+    "role": "seated",
+    "bytes": 2481365,
+    "sha256": "3e6b4286a99e0586a72ec6e51a03bf5392f1dc4b74c3bc9b7493c33f2de50e69"
+  },
+  {
+    "originalName": "Brooding Elegance on Mossy Steps.png",
+    "stem": "campaign-seated-hand-portrait",
+    "role": "rest",
+    "bytes": 2197479,
+    "sha256": "4cd06b4dfc84a3e23563613f6ec0ee3569cf9cd7c04db8ab9cd99a4916211f20"
+  },
+  {
+    "originalName": "Avant-Garde Blackwear Against Mossy Concrete.png",
+    "stem": "campaign-standing-full-length",
+    "role": "standing",
+    "bytes": 2639252,
+    "sha256": "66828dc36aa8327e8622250e33d2c470033dafa0dfdda50c08adcece37c3f99f"
+  },
+  {
+    "originalName": "Moody Architectural Noir Editorial-2.png",
+    "stem": "campaign-column-lean",
+    "role": "lean",
+    "bytes": 2759410,
+    "sha256": "3b20c94ecfc61dbcdff95653139bfcbdf32a57cc89eabd1b57d22ccbacbf8648"
+  },
+  {
+    "originalName": "Mossy Concrete, Sculptural Black Coat-1.png",
+    "stem": "campaign-sculptural-mid-portrait",
+    "role": "drape",
+    "bytes": 2354388,
+    "sha256": "9e3186c04fef7f7df867beef95b775cb199bd92ae61b0dc2b6920a350949db35"
+  },
+  {
+    "originalName": "Sculptural Black Coat Portrait-2.png",
+    "stem": "campaign-high-collar-close-up",
+    "role": "portrait",
+    "bytes": 2304697,
+    "sha256": "644f308ff52c578d8fb0f69d152d016b9fcee000856941a6a07770be31e3fcc2"
+  }
+]
