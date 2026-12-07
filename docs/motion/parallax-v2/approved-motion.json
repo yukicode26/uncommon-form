@@ -1,0 +1,13 @@
+{
+  "rules": [
+    "  .rfv2[data-motion] .v2-hero-photo { overflow: hidden; }",
+    "  .rfv2[data-motion] .v2-hero-photo img { animation: v2-hero-enter 900ms cubic-bezier(.22, 1, .36, 1) backwards; }",
+    "  .rfv2[data-motion] .v2-title-line { display: inline-block; animation: v2-type-enter 760ms cubic-bezier(.22, 1, .36, 1) 80ms backwards; }",
+    "  .rfv2[data-motion] .v2-title-line:last-child { animation-delay: 180ms; }",
+    "  .rfv2[data-motion] .v2-study-image img { transition: transform 1600ms cubic-bezier(.2, .65, .3, 1); }",
+    "  .rfv2[data-motion] .v2-study:hover .v2-study-image img { transform: scale(1.025); }",
+    "@keyframes v2-hero-enter {\n  from { opacity: .88; clip-path: inset(0 0 2% 0); transform: scale(1.018); }\n  to { opacity: 1; clip-path: inset(0); transform: scale(1); }\n}",
+    "@keyframes v2-type-enter {\n  from { opacity: .85; transform: translateY(10px); }\n  to { opacity: 1; transform: translateY(0); }\n}"
+  ],
+  "sourceSha256": "af6ff1dcc821325fbc135d02c9a746e3fa7d417c6158b6cda5e5a9cbe8b841e6"
+}

@@ -176,3 +176,28 @@
   .v2-colophon { flex-direction: column; gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .rfv2 *, .rfv2 *::before, .rfv2 *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .rfv2[data-motion] .v2-hero-photo { overflow: hidden; }
+  .rfv2[data-motion] .v2-hero-photo img { animation: v2-hero-enter 900ms cubic-bezier(.22, 1, .36, 1) backwards; }
+  .rfv2[data-motion] .v2-title-line { display: inline-block; animation: v2-type-enter 760ms cubic-bezier(.22, 1, .36, 1) 80ms backwards; }
+  .rfv2[data-motion] .v2-title-line:last-child { animation-delay: 180ms; }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .rfv2[data-motion] .v2-study-image img { transition: transform 1600ms cubic-bezier(.2, .65, .3, 1); }
+  .rfv2[data-motion] .v2-study:hover .v2-study-image img { transform: scale(1.025); }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .rfv2[data-motion] .v2-cinema > figure,
+  .rfv2[data-motion] .v2-detail-panel > figure,
+  .rfv2[data-motion] .v2-manifesto > figure,
+  .rfv2[data-motion] .v2-manifesto-copy { transform: translate3d(0, var(--v2-parallax-y, 0px), 0); }
+}
+@keyframes v2-hero-enter {
+  from { opacity: .88; clip-path: inset(0 0 2% 0); transform: scale(1.018); }
+  to { opacity: 1; clip-path: inset(0); transform: scale(1); }
+}
+@keyframes v2-type-enter {
+  from { opacity: .85; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

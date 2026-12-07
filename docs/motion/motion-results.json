@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-07T13:17:48.690Z",
+  "base": "http://127.0.0.1:4174",
+  "baseline": "9ce39786d2e3e2fed099db7adc700358d577a972",
+  "preserved": 454,
+  "browsers": [
+    {
+      "name": "chromium",
+      "version": "159.0.8154.6"
+    },
+    {
+      "name": "firefox",
+      "version": "159.0"
+    },
+    {
+      "name": "webkit",
+      "version": "27.2"
+    }
+  ],
+  "cases": [
+    {
+      "name": "chromium",
+      "width": 320,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 375,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 768,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 1024,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 1440,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 320,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 375,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 768,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 1024,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 1440,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 320,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 375,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 768,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 1024,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 1440,
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    }
+  ],
+  "errors": []
+}

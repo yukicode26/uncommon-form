@@ -13,7 +13,7 @@ const meta = {
   parameters: {
     layout: 'fullscreen', a11y: { test: 'error' },
     viewport: { options: { mobile: { name: '375px', styles: { width: '375px', height: '900px' } }, desktop: { name: '1440px', styles: { width: '1440px', height: '900px' } } } },
-    docs: { description: { component: 'Approved production colour direction from the supplied mockup. Six original campaign photographs, three editorial collection studies, a six-frame keyboard-operated lookbook and shared Tabs for construction crops. The mockup and whole collage never render in the website. The monochrome archive and all previous explorations remain preserved. The exploration-only link is absent by default.' } },
+    docs: { description: { component: 'Approved production colour direction from the supplied mockup. Six original campaign photographs, three editorial collection studies, a six-frame keyboard-operated lookbook and shared Tabs for construction crops. The mockup and whole collage never render in the website. The monochrome archive and all previous explorations remain preserved. The exploration-only link is absent by default. Optional motion adds a short visible hero entrance, fine-pointer collection zoom and desktop-only bounded editorial parallax; reduced motion restores the static design.' } },
   },
 } satisfies Meta<typeof RawFormV2>;
 export default meta;
@@ -110,5 +110,45 @@ export const PreservedExploration: Story = {
   play: async ({ canvasElement }) => {
     await viewport(1440);
     await expect(within(canvasElement).getByRole('link', { name: /View monochrome archive/ })).toHaveAttribute('href', '/monochrome.html');
+  },
+};
+
+export const EditorialMotion: Story = {
+  args: { motion: true },
+  globals: { viewport: { value: 'desktop' } },
+  play: async ({ canvasElement }) => {
+    await viewport(1440);
+    const section = canvasElement.querySelector<HTMLElement>('#v2-manifesto')!;
+    section.scrollIntoView({ block: 'center', behavior: 'instant' });
+    await waitFor(() => expect(section.style.getPropertyValue('--v2-parallax-y')).toMatch(/px$/));
+    const before = section.style.getPropertyValue('--v2-parallax-y');
+    window.scrollBy({ top: -120, behavior: 'instant' });
+    await waitFor(() => expect(section.style.getPropertyValue('--v2-parallax-y')).not.toBe(before));
+    const change = parseFloat(section.style.getPropertyValue('--v2-parallax-y')) - parseFloat(before);
+    await expect(Math.abs(change)).toBeGreaterThan(10);
+    await expect(Math.abs(parseFloat(section.style.getPropertyValue('--v2-parallax-y')))).toBeLessThanOrEqual(40);
+    const collection = within(canvasElement).getByRole('group', { name: 'Collection studies' });
+    const first = within(collection).getAllByRole('button')[0];
+    first.focus();
+    await userEvent.keyboard('[Enter]');
+    await expect(first).toHaveFocus();
+    await expect(first).toHaveAttribute('aria-pressed', 'true');
+  },
+};
+
+export const MobileMotion: Story = {
+  args: { motion: true },
+  globals: { viewport: { value: 'mobile' } },
+  play: async ({ canvasElement }) => {
+    await viewport(375);
+    const section = canvasElement.querySelector<HTMLElement>('#v2-manifesto')!;
+    section.scrollIntoView({ block: 'center', behavior: 'instant' });
+    await waitFor(() => expect(section.style.getPropertyValue('--v2-parallax-y')).toBe(''));
+    await expect(getComputedStyle(section.querySelector('figure')!).transform).toBe('none');
+    const menu = within(canvasElement).getByRole('button', { name: 'Menu' });
+    await userEvent.click(menu);
+    await expect(menu).toHaveAttribute('aria-expanded', 'true');
+    await userEvent.keyboard('[Escape]');
+    await expect(menu).toHaveFocus();
   },
 };

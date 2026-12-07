@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-07T13:32:04.804Z",
+  "base": "http://127.0.0.1:4174",
+  "baseline": "9ce39786d2e3e2fed099db7adc700358d577a972",
+  "preserved": 454,
+  "browsers": [
+    {
+      "name": "chromium",
+      "version": "159.0.8154.6"
+    },
+    {
+      "name": "firefox",
+      "version": "159.0"
+    },
+    {
+      "name": "webkit",
+      "version": "27.2"
+    }
+  ],
+  "cases": [
+    {
+      "name": "chromium",
+      "width": 320,
+      "travel": [],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 375,
+      "travel": [],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 768,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 99.98,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 79.97999999999999,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 44.99998474121094,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 60,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 1024,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 99.96,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 79.96000000000001,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 45,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 59.96,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "chromium",
+      "width": 1440,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 99.93,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10.07000732421875,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 79.97999999999999,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 44.99998474121094,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 60,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 320,
+      "travel": [],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 375,
+      "travel": [],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 768,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 100,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 80,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 44.999969482421875,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 60,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 1024,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 100,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 80,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 45,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 60,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "firefox",
+      "width": 1440,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 100,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 80,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 44.999969482421875,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 60,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 320,
+      "travel": [],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 375,
+      "travel": [],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "disabled on mobile/touch",
+      "hover": "disabled on touch",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 768,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 99.98,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 79.97999999999999,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 45,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 59.91,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 1024,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 99.96,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 79.91,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 45,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 59.96,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    },
+    {
+      "name": "webkit",
+      "width": 1440,
+      "travel": [
+        {
+          "selector": "#v2-details",
+          "requestedTravel": 100,
+          "measuredTravel": 99.91,
+          "bounds": [
+            -24,
+            76
+          ],
+          "minimumGap": 10,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": "#v2-manifesto",
+          "requestedTravel": 80,
+          "measuredTravel": 79.97999999999999,
+          "bounds": [
+            -40,
+            40
+          ],
+          "minimumGap": 45,
+          "noCrop": true,
+          "layoutStable": true
+        },
+        {
+          "selector": ".v2-cinema",
+          "requestedTravel": 60,
+          "measuredTravel": 59.91,
+          "bounds": [
+            -30,
+            30
+          ],
+          "minimumGap": 5,
+          "noCrop": true,
+          "layoutStable": true
+        }
+      ],
+      "entrance": "visible, staggered, <1s; controls accessible",
+      "parallax": "bounded, native scroll, tab replacement and live preference/resize verified",
+      "hover": "1.025 max, reversible",
+      "reducedMotion": "all effects disabled and offsets removed",
+      "overflow": "passed",
+      "exploration": "static"
+    }
+  ],
+  "errors": []
+}

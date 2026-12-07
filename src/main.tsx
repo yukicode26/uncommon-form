@@ -6,6 +6,6 @@ import './index.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <RawFormV2 />
+    <RawFormV2 motion />
   </StrictMode>,
 )
